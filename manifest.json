@@ -1,6 +1,6 @@
 {
-  "coletado_em": "2026-11-29T16:12:29-03:00",
-  "iniciado_em": "2026-11-29T15:44:41-03:00",
+  "coletado_em": "2026-11-30T20:55:24-03:00",
+  "iniciado_em": "2026-11-30T20:27:46-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "portalLicitacoes": "https://transparencia.abase.com.br/licitacoes/apvqyIT7vjY=",
@@ -23,7 +23,7 @@
     }
   },
   "arquivos": {
-    "licitacoes/2025.json": "sha256:5bf1a4ef5323191a68b7a2e41b77181cba8060647035cadf11c888020a345327",
+    "licitacoes/2025.json": "sha256:34c2a3776bc7daf687fd4d8e7a22f816146bab0dc35dff6409356755df39526c",
     "licitacoes/2026.json": "sha256:337c5c6f0471eac101ccf6da0cfc7945bb7981d9b4ed7044dbce623ec2f569bb",
     "detalhes/46067.json": "sha256:1989fd4c7a15b8434d913b9757e9489018af1cef1a8d47052ea5c6f465bbeaa8",
     "detalhes/46068.json": "sha256:ddf61b6da2331c79fea000f56b81aabe0ff596dfc75ed3240df6f82d3e13b0f3",
@@ -85,7 +85,7 @@
     "detalhes/46124.json": "sha256:4d1b8ae06a1c5234b2cb53bb5b32c00bb9dca4f12b1c55fe8f13dd779dab19bc",
     "detalhes/46125.json": "sha256:a4393388843d25bbcf6f23e507b0c4e81ebd261d23710ab95aaf0606fd2a1004",
     "detalhes/46126.json": "sha256:1e13b266d899309c56c2f07f7feeea8f6755c5716b88a783c7bef1d7452ef615",
-    "detalhes/46127.json": "sha256:7683c5b820df8e36ab6cb9b3c82407961e67ed5fdbb2b672269275dccd7525a0",
+    "detalhes/46127.json": "sha256:743d2ce357b27f6ce5574bc56bcc622c994508434dcad391e4a25d909bbebd59",
     "detalhes/46128.json": "sha256:9fe192774e4e242af5410aa6af23d2b7283e6f30fbf4d50c3e98db647b9cf728",
     "detalhes/46129.json": "sha256:3ad4ad2ad368d61d8f2cc6af688ddf47789d47251d004fc42cd9234a0bd55a76",
     "detalhes/46130.json": "sha256:a0b2d17cdfacb2571b08477b8c92b7be4e3887721ab1042fcf1a54708ce6dead",
@@ -393,7 +393,7 @@
     "detalhes/46064.json": "sha256:c36168ada07dd261b1228270d13a84f57848231ef5c222cf00549268f2d7951d",
     "detalhes/46065.json": "sha256:afe5ca6550757e9e801a0f68c9e007056b6d5d5f9e1087a7bc1444e816a1a884",
     "detalhes/46066.json": "sha256:12bcd7c6019113d4d1fb3ee29e99a008e1c36136700f2e34019a198e255fda94",
-    "historico-alteracoes.json": "sha256:11f8f640316afd367e24ba3c91c34f14e629985720fe34a88b30a0247a5e56df",
+    "historico-alteracoes.json": "sha256:eb6f65dd51362e8dd92611aedebb83bbc43924cfeadc0caab42855c8c6f13ec3",
     "cnpj.json": "sha256:9fdb75220ad02a9525cc4772a69b150b570fa416b886efd25b63571abdcfe2f4"
   }
 }
