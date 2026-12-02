@@ -1,6 +1,6 @@
 {
-  "coletado_em": "2026-11-30T20:55:24-03:00",
-  "iniciado_em": "2026-11-30T20:27:46-03:00",
+  "coletado_em": "2026-12-02T05:31:19-03:00",
+  "iniciado_em": "2026-12-02T05:03:51-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "portalLicitacoes": "https://transparencia.abase.com.br/licitacoes/apvqyIT7vjY=",
@@ -23,7 +23,7 @@
     }
   },
   "arquivos": {
-    "licitacoes/2025.json": "sha256:34c2a3776bc7daf687fd4d8e7a22f816146bab0dc35dff6409356755df39526c",
+    "licitacoes/2025.json": "sha256:c8e584551b9f5eb788d7879633eca4b852c37d6be38594000cd70bdf8f0c75eb",
     "licitacoes/2026.json": "sha256:337c5c6f0471eac101ccf6da0cfc7945bb7981d9b4ed7044dbce623ec2f569bb",
     "detalhes/46067.json": "sha256:1989fd4c7a15b8434d913b9757e9489018af1cef1a8d47052ea5c6f465bbeaa8",
     "detalhes/46068.json": "sha256:ddf61b6da2331c79fea000f56b81aabe0ff596dfc75ed3240df6f82d3e13b0f3",
@@ -85,7 +85,7 @@
     "detalhes/46124.json": "sha256:4d1b8ae06a1c5234b2cb53bb5b32c00bb9dca4f12b1c55fe8f13dd779dab19bc",
     "detalhes/46125.json": "sha256:a4393388843d25bbcf6f23e507b0c4e81ebd261d23710ab95aaf0606fd2a1004",
     "detalhes/46126.json": "sha256:1e13b266d899309c56c2f07f7feeea8f6755c5716b88a783c7bef1d7452ef615",
-    "detalhes/46127.json": "sha256:743d2ce357b27f6ce5574bc56bcc622c994508434dcad391e4a25d909bbebd59",
+    "detalhes/46127.json": "sha256:a99433401166b7e232d80f7ad68ce5a224896bfcd1781649a71a3eb487eadf33",
     "detalhes/46128.json": "sha256:9fe192774e4e242af5410aa6af23d2b7283e6f30fbf4d50c3e98db647b9cf728",
     "detalhes/46129.json": "sha256:3ad4ad2ad368d61d8f2cc6af688ddf47789d47251d004fc42cd9234a0bd55a76",
     "detalhes/46130.json": "sha256:a0b2d17cdfacb2571b08477b8c92b7be4e3887721ab1042fcf1a54708ce6dead",
@@ -98,7 +98,7 @@
     "detalhes/46137.json": "sha256:2a3e8bbe72e31584304f255ebfc29764b171174a3d732658abaeb12b232fd200",
     "detalhes/46138.json": "sha256:2ca8e6f31d936b9a0e025b99ae55c08deff4262b6ca43faeaac2e721f418499b",
     "detalhes/46139.json": "sha256:3f8bfbe6aa3a0d29244f9b2fc13711135112ced33de7f6db49128daa16dfaf6b",
-    "detalhes/46140.json": "sha256:9041a275685d3c6e421adb82591e3278b81483d8e77400fb07d1b0829ff0f105",
+    "detalhes/46140.json": "sha256:cc0dda0046e04d5b80d1da5d645f03b715086d1c37bf644c794e6e8d6f13aac4",
     "detalhes/46141.json": "sha256:1c7b90781dd55d2edcbb866410984bcf1b322b759ba57db662e13011d28a6b5a",
     "detalhes/46142.json": "sha256:cb6aefad9fd8c6079529c1392c67b10e6aae3349c9dd58af6166901799763c1b",
     "detalhes/46143.json": "sha256:88f4492cc89b2a59b220e22e9d174d780531fa38c0875c30e258e4a657ffec5e",
@@ -211,7 +211,7 @@
     "detalhes/46254.json": "sha256:acc98f27719bd48073d7770173a7b05c4a92fdb283953305227fe911cc371183",
     "detalhes/46256.json": "sha256:6a8d8176d7c38ff7bf83c47f7c42c16fcd4ee6083447862dcc68bead21baa58a",
     "detalhes/55856.json": "sha256:bdcc6f8dc997d64da9d8d2a124ae7f0d3c6ed67e759062f2dd2076c0b5c2e031",
-    "detalhes/55849.json": "sha256:de90951af73a6302d2efef2d24307040c0ee7572c19c629260c2636a4e35ebe1",
+    "detalhes/55849.json": "sha256:71fad529360500208bf778da7f17cdefcbc285a10211b5603e062d1c91a6acab",
     "detalhes/55819.json": "sha256:f151da6fe2d5d2f42d2e2d5bc152f95a0d6d530c4843bd30208cc74f80411513",
     "detalhes/55786.json": "sha256:4773265e62a20b1e241064114326e9b045cbf2ad796bcdc461129c346b153958",
     "detalhes/55776.json": "sha256:d147f4f705879631371800addc64372698667e715da6e18b97cf50905a53a041",
@@ -393,7 +393,7 @@
     "detalhes/46064.json": "sha256:c36168ada07dd261b1228270d13a84f57848231ef5c222cf00549268f2d7951d",
     "detalhes/46065.json": "sha256:afe5ca6550757e9e801a0f68c9e007056b6d5d5f9e1087a7bc1444e816a1a884",
     "detalhes/46066.json": "sha256:12bcd7c6019113d4d1fb3ee29e99a008e1c36136700f2e34019a198e255fda94",
-    "historico-alteracoes.json": "sha256:eb6f65dd51362e8dd92611aedebb83bbc43924cfeadc0caab42855c8c6f13ec3",
+    "historico-alteracoes.json": "sha256:b16648aefbd70325033815e0e820b4f439e53a44e95f53926eaabb114546885a",
     "cnpj.json": "sha256:9fdb75220ad02a9525cc4772a69b150b570fa416b886efd25b63571abdcfe2f4"
   }
 }

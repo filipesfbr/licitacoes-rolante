@@ -2,13 +2,13 @@
 "vencedores":[
 {"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"JOEL TEIXEIRA DA SILVA","documento":"34.797.283/0001-66","descricao":"OFICINAS DE MÚSICA","descricao_adicional":"<p>OFICINAS DE MUSIC PARA USUÁRIOS ATENDIDOS PELO SCFV (SERVIÇO DE CONVIVÊNCIA E FORTALECIMENTO DE VÍNCULOS ).</p>","unidade":"UN","valor_referencia":72.39,"valor_vencedor":57.86,"quantidade":2080},
 {"lote":0,"item":2,"pessoa_fisica":false,"fornecedor":"FLAVIA DOS SANTOS","documento":"30.154.277/0001-30","descricao":"OFICINAS DE MANICURE","descricao_adicional":"<p>OFICINAS DE MANICURE PARA USUÁRIOS DO SCFV (SERVIÇO DE CONVIVÊNCIA E FORTALECIMENTO DE VINCULOS)</p>","unidade":"UN","valor_referencia":89.67,"valor_vencedor":44.83,"quantidade":1160},
-{"lote":0,"item":4,"pessoa_fisica":false,"fornecedor":"RAI LUIZ BONALUME","documento":"35.901.924/0001-43","descricao":"ASSESSORIA E ORGANIZAÇÃO DE EVENTOS E OFICINAS DE TEATRO","descricao_adicional":null,"unidade":"UN","valor_referencia":86.9,"valor_vencedor":49.99,"quantidade":1300}
+{"lote":0,"item":4,"pessoa_fisica":false,"fornecedor":"RAI LUIZ BONALUME","documento":"35.901.924/0001-43","descricao":"ASSESSORIA E ORGANIZAÇÃO DE EVENTOS E OFICINAS DE TEATRO","descricao_adicional":"","unidade":"UN","valor_referencia":86.9,"valor_vencedor":49.99,"quantidade":1300}
 ]
 ,"itens":[
 {"lote":0,"item":1,"descricao":"OFICINAS DE MÚSICA","descricao_adicional":"<p>OFICINAS DE MUSIC PARA USUÁRIOS ATENDIDOS PELO SCFV (SERVIÇO DE CONVIVÊNCIA E FORTALECIMENTO DE VÍNCULOS ).</p>","unidade":"UN","quantidade_min":0,"quantidade_max":2080,"valor_referencia":72.39},
 {"lote":0,"item":2,"descricao":"OFICINAS DE MANICURE","descricao_adicional":"<p>OFICINAS DE MANICURE PARA USUÁRIOS DO SCFV (SERVIÇO DE CONVIVÊNCIA E FORTALECIMENTO DE VINCULOS)</p>","unidade":"UN","quantidade_min":0,"quantidade_max":624,"valor_referencia":89.67},
 {"lote":0,"item":3,"descricao":"OFICINAS DE DANÇA CONTEMPORÂNEA E BALLET","descricao_adicional":null,"unidade":"UN","quantidade_min":0,"quantidade_max":1040,"valor_referencia":79.42},
-{"lote":0,"item":4,"descricao":"ASSESSORIA E ORGANIZAÇÃO DE EVENTOS E OFICINAS DE TEATRO","descricao_adicional":null,"unidade":"UN","quantidade_min":0,"quantidade_max":1300,"valor_referencia":86.9}
+{"lote":0,"item":4,"descricao":"ASSESSORIA E ORGANIZAÇÃO DE EVENTOS E OFICINAS DE TEATRO","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":1300,"valor_referencia":86.9}
 ]
 ,"anexos":[
 {"sequencia":1,"data":"2025-09-25","tipo":"","fase":"Fase Interna","link_publico":"9474fc80-f11a-43cc-9ba2-f216244c3770"},

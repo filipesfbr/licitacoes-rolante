@@ -1,9 +1,9 @@
 {"codigo":55849,
 "vencedores":[
-{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"CIRC PAIS E MESTRES DA E.E.E.B COMENDADOR ALBINO SOUZA CRUZ","documento":"95.213.351/0001-97","descricao":"CONCESSÃO DE AUXILIO FINANCEIRO","descricao_adicional":null,"unidade":"UN","valor_referencia":5000,"valor_vencedor":5000,"quantidade":1}
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"CIRC PAIS E MESTRES DA E.E.E.B COMENDADOR ALBINO SOUZA CRUZ","documento":"95.213.351/0001-97","descricao":"CONCESSÃO DE AUXILIO FINANCEIRO","descricao_adicional":"","unidade":"UN","valor_referencia":5000,"valor_vencedor":5000,"quantidade":1}
 ]
 ,"itens":[
-{"lote":0,"item":1,"descricao":"CONCESSÃO DE AUXILIO FINANCEIRO","descricao_adicional":null,"unidade":"UN","quantidade_min":0,"quantidade_max":1,"valor_referencia":5000}
+{"lote":0,"item":1,"descricao":"CONCESSÃO DE AUXILIO FINANCEIRO","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":1,"valor_referencia":5000}
 ]
 ,"anexos":[
 {"sequencia":1,"data":"2026-11-25","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"1f180198-02bb-4eee-b2f3-de7997dc2cea"},
