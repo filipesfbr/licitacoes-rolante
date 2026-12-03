@@ -1,6 +1,6 @@
 {
-  "coletado_em": "2026-12-02T05:31:19-03:00",
-  "iniciado_em": "2026-12-02T05:03:51-03:00",
+  "coletado_em": "2026-12-03T10:09:02-03:00",
+  "iniciado_em": "2026-12-03T09:41:34-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "portalLicitacoes": "https://transparencia.abase.com.br/licitacoes/apvqyIT7vjY=",
@@ -209,7 +209,7 @@
     "detalhes/46250.json": "sha256:670ca639bc300e8ea31696c9a04fafe5fdd173e5631e6cb92c8a61e9171b706a",
     "detalhes/46252.json": "sha256:695d6d9eb0d1b50906426f077a998495b5b32b1ef053bf126dd96a82e632bc46",
     "detalhes/46254.json": "sha256:acc98f27719bd48073d7770173a7b05c4a92fdb283953305227fe911cc371183",
-    "detalhes/46256.json": "sha256:6a8d8176d7c38ff7bf83c47f7c42c16fcd4ee6083447862dcc68bead21baa58a",
+    "detalhes/46256.json": "sha256:668a43912fcb65c6dea6ea32bcbcbefbd198e3913d5592c5c2376f281ebd03c2",
     "detalhes/55856.json": "sha256:bdcc6f8dc997d64da9d8d2a124ae7f0d3c6ed67e759062f2dd2076c0b5c2e031",
     "detalhes/55849.json": "sha256:71fad529360500208bf778da7f17cdefcbc285a10211b5603e062d1c91a6acab",
     "detalhes/55819.json": "sha256:f151da6fe2d5d2f42d2e2d5bc152f95a0d6d530c4843bd30208cc74f80411513",
@@ -385,7 +385,7 @@
     "detalhes/46056.json": "sha256:389a8ad20175d7b9f81c2d4b51a4d2fd8fbc0d17015da2f825de5e7451a73faa",
     "detalhes/46057.json": "sha256:e4ff23ef7d549afa162d05f987528006d53c640893b504bc7d53afb139968f65",
     "detalhes/46058.json": "sha256:7f9c9deaa823c4d50992c78bc412e8b3ccedf9902bf172685fdaf36f5a0a5e70",
-    "detalhes/46059.json": "sha256:05876ac492a1cb275d807cdc712a697d6503e7726a81034ecba36f15bae7421b",
+    "detalhes/46059.json": "sha256:fad1727d2347293ac8262eef5555e9cbe053bb3e687e79e776b6eabda4057a37",
     "detalhes/46060.json": "sha256:82b559e711c06b8d1fab3f4dfa25ecbb010033fd63ac11860005108e9e791467",
     "detalhes/46061.json": "sha256:20a54f1ef54f33dfa92fc27f93ac2f277e0ab67d812c0f053f1f2ac671ec80ee",
     "detalhes/46062.json": "sha256:9fd79b99dc61a7043c0bc7760fd6922eee99ac8b986fef9f112033d0a864fe62",
