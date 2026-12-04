@@ -1,5 +1,7 @@
 {"codigo":54150,
-"vencedores":[]
+"vencedores":[
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"ENGEO CONSULTORIA E ASSESSORIA LTDA","documento":"51.879.848/0001-73","descricao":"CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DOS SERVIÇOS DE RESTABELECIMENTO, NIVELAMENTO E COMPACTAÇÃO DO SOLO NOS TRECHOS DAS ESTRADAS VICINAIS LINHA MERGENER E AÇOUTA CAVALO, NO MUNICÍPIO DE ROLANTE/RS","descricao_adicional":"<p style=\"text-align:justify\"><span style=\"color:#000000\">Contrata&ccedil;&atilde;o de empresa especializada para execu&ccedil;&atilde;o dos servi&ccedil;os de restabelecimento, nivelamento e compacta&ccedil;&atilde;o do solo nos trechos das estradas vicinais Linha Mergener e A&ccedil;outa Cavalo, conforme projetos, memoriais descritivos e planilha or&ccedil;ament&aacute;ria, no munic&iacute;pio de Rolante/RS, com recursos oriundos do Termo de Conv&ecirc;nio FPE n&ordm; 1179/2026, Processo n&deg; 25/1500-0039048-7. A execu&ccedil;&atilde;o abranger&aacute; &aacute;rea total de 34.697,50 m&sup2; (trinta e quatro mil, seiscentos e noventa e sete v&iacute;rgula cinquenta metros quadrados). Sendo 20.700,00m&sup2; (vinte mil e setecentos metros quadrados) na Estrada A&ccedil;outa Cavalo e 13.997,50m&sup2; (treze mil, novecentos e noventa e sete v&iacute;rgula cinquenta metros quadrados) na Linha Mergener.</span></p>\n","unidade":"UN","valor_referencia":138045.95,"valor_vencedor":137988.47,"quantidade":1}
+]
 ,"itens":[
 {"lote":0,"item":1,"descricao":"CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DOS SERVIÇOS DE RESTABELECIMENTO, NIVELAMENTO E COMPACTAÇÃO DO SOLO NOS TRECHOS DAS ESTRADAS VICINAIS LINHA MERGENER E AÇOUTA CAVALO, NO MUNICÍPIO DE ROLANTE/RS","descricao_adicional":"<p style=\"text-align:justify\"><span style=\"color:#000000\">Contrata&ccedil;&atilde;o de empresa especializada para execu&ccedil;&atilde;o dos servi&ccedil;os de restabelecimento, nivelamento e compacta&ccedil;&atilde;o do solo nos trechos das estradas vicinais Linha Mergener e A&ccedil;outa Cavalo, conforme projetos, memoriais descritivos e planilha or&ccedil;ament&aacute;ria, no munic&iacute;pio de Rolante/RS, com recursos oriundos do Termo de Conv&ecirc;nio FPE n&ordm; 1179/2026, Processo n&deg; 25/1500-0039048-7. A execu&ccedil;&atilde;o abranger&aacute; &aacute;rea total de 34.697,50 m&sup2; (trinta e quatro mil, seiscentos e noventa e sete v&iacute;rgula cinquenta metros quadrados). Sendo 20.700,00m&sup2; (vinte mil e setecentos metros quadrados) na Estrada A&ccedil;outa Cavalo e 13.997,50m&sup2; (treze mil, novecentos e noventa e sete v&iacute;rgula cinquenta metros quadrados) na Linha Mergener.</span></p>\n","unidade":"UN","quantidade_min":0,"quantidade_max":1,"valor_referencia":138045.95}
 ]
@@ -33,7 +35,7 @@
 {"sequencia":27,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"2f2f5eb5-655a-4166-a05b-dc230d82dce0"},
 {"sequencia":28,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"264995ff-dcbe-41fb-8f67-4d73f8ed73a6"},
 {"sequencia":29,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"77a89fdc-3044-47f1-9a53-c0a17672ec5c"},
-{"sequencia":30,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/vey31ool5akcigq7o2nt_Documentos%20EC%20013-2026.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261126%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261126T200241Z&X-Amz-SignedHeaders=host&X-Amz-Signature=2200ba8d356e66218cbc9fe94d7638f1c3c0ae4b6b07cdfa7f7112f2b9acdf1e"},
+{"sequencia":30,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/vey31ool5akcigq7o2nt_Documentos%20EC%20013-2026.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261204%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261204T193331Z&X-Amz-SignedHeaders=host&X-Amz-Signature=9231a502f0f7aabad80b5ce0ffdec4ddb5181d074ec920b0e0adfed44a70c333"},
 {"sequencia":31,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"09d24336-7827-4295-93a7-d085bbf83675"},
 {"sequencia":32,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"7cdee0a3-1ff7-4cda-a185-e749c6dee14f"},
 {"sequencia":33,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"b9cf8ea8-4909-4684-a073-7a6eea5a463f"},
@@ -41,6 +43,12 @@
 {"sequencia":35,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"4e1d69c3-c885-4f56-a4a4-e0b8111a67d7"},
 {"sequencia":36,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"47e62c84-b05b-4f1d-b821-32c17d2c2e3a"},
 {"sequencia":37,"data":null,"tipo":"Revogação de ofício","fase":"Habilitação/Propostas","link_publico":"1d376599-c4ac-4b8b-866a-4cb59f0d0a92"},
-{"sequencia":38,"data":null,"tipo":"Outros documentos","fase":"Habilitação/Propostas","link_publico":"7d9487d6-ffa9-4e2c-971a-053c1e318d79"}
+{"sequencia":38,"data":null,"tipo":"Outros documentos","fase":"Habilitação/Propostas","link_publico":"7d9487d6-ffa9-4e2c-971a-053c1e318d79"},
+{"sequencia":39,"data":"2026-11-30","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"f96ead66-1e91-44be-9e17-d0d225dcf47a"},
+{"sequencia":40,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"e7e6b2bd-a879-4632-bd7a-c6216469ca47"},
+{"sequencia":41,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"f48ecbf0-5a19-4efa-b5f5-58ad9af648a3"},
+{"sequencia":42,"data":null,"tipo":"Atas do RDC (propostas/lances/habilitação)","fase":"Habilitação/Propostas","link_publico":"7987028d-a4f8-4e4f-b881-0d9d07b2f5de"},
+{"sequencia":43,"data":null,"tipo":"Adjudicação","fase":"Adjudicação/Homologação","link_publico":"d5e96e79-6ef8-4bba-9fea-4781c815f187"},
+{"sequencia":44,"data":null,"tipo":"Homologação","fase":"Adjudicação/Homologação","link_publico":"daa2d8d6-0d25-4c50-914c-c3b075cb7ebf"}
 ]
 }

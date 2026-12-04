@@ -1,6 +1,6 @@
 {
-  "coletado_em": "2026-12-03T10:09:02-03:00",
-  "iniciado_em": "2026-12-03T09:41:34-03:00",
+  "coletado_em": "2026-12-04T16:41:15-03:00",
+  "iniciado_em": "2026-12-04T16:13:00-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "portalLicitacoes": "https://transparencia.abase.com.br/licitacoes/apvqyIT7vjY=",
@@ -18,13 +18,13 @@
       "com_vencedor": 177
     },
     "2026": {
-      "licitacoes": 183,
-      "com_vencedor": 159
+      "licitacoes": 184,
+      "com_vencedor": 162
     }
   },
   "arquivos": {
     "licitacoes/2025.json": "sha256:c8e584551b9f5eb788d7879633eca4b852c37d6be38594000cd70bdf8f0c75eb",
-    "licitacoes/2026.json": "sha256:337c5c6f0471eac101ccf6da0cfc7945bb7981d9b4ed7044dbce623ec2f569bb",
+    "licitacoes/2026.json": "sha256:7293fb79ade188fce9cf81194f7a79f828a42e71d3e4a692811e3f753dafee68",
     "detalhes/46067.json": "sha256:1989fd4c7a15b8434d913b9757e9489018af1cef1a8d47052ea5c6f465bbeaa8",
     "detalhes/46068.json": "sha256:ddf61b6da2331c79fea000f56b81aabe0ff596dfc75ed3240df6f82d3e13b0f3",
     "detalhes/46069.json": "sha256:68cf157fe14d056f29a340470de4590e1eef8ac7f290e82fd07f36859f7ff33b",
@@ -210,6 +210,7 @@
     "detalhes/46252.json": "sha256:695d6d9eb0d1b50906426f077a998495b5b32b1ef053bf126dd96a82e632bc46",
     "detalhes/46254.json": "sha256:acc98f27719bd48073d7770173a7b05c4a92fdb283953305227fe911cc371183",
     "detalhes/46256.json": "sha256:668a43912fcb65c6dea6ea32bcbcbefbd198e3913d5592c5c2376f281ebd03c2",
+    "detalhes/55937.json": "sha256:7c5cb14d625176dc6705c240d10d555ff64f5782621f8a0fe054d1d6736bee31",
     "detalhes/55856.json": "sha256:bdcc6f8dc997d64da9d8d2a124ae7f0d3c6ed67e759062f2dd2076c0b5c2e031",
     "detalhes/55849.json": "sha256:71fad529360500208bf778da7f17cdefcbc285a10211b5603e062d1c91a6acab",
     "detalhes/55819.json": "sha256:f151da6fe2d5d2f42d2e2d5bc152f95a0d6d530c4843bd30208cc74f80411513",
@@ -228,7 +229,7 @@
     "detalhes/55565.json": "sha256:161c1ec00f952f01f4487c1eb75d776ac0ac41cba240a7854b7ad46392796cef",
     "detalhes/55564.json": "sha256:0f10cb9ff34f3e033acaadbfad096635f5296bd878e3ef3ba4d2f7dc34223548",
     "detalhes/55561.json": "sha256:0e6984e913532f67f37b0f96a30209d68558c3664edaf3ddce6f1a40b298484f",
-    "detalhes/55507.json": "sha256:97d53ed82b201277ef31b912b2d1d980302521676e145eb28df8d093125bb87c",
+    "detalhes/55507.json": "sha256:05cb162c75f6d3ec7988376d804683b83c3a23df51b3a77bebed698836632a4d",
     "detalhes/55477.json": "sha256:c93f526c752b2a9319477649d2c296d2db2f3033a96be6353bada653a107048e",
     "detalhes/55441.json": "sha256:8bbbad9ee2421866aa104b2351c808465d81caf62b573b581f7f185d113ac7ff",
     "detalhes/55421.json": "sha256:850216a5fdebd084c62537be840f6bb600b9b669f969e0d6534c57fc5f317e90",
@@ -289,7 +290,7 @@
     "detalhes/54281.json": "sha256:365ff80edd85ccfc9d5404969a36f78dd8648068df0ab63e3d2cbfc7f83d5dcf",
     "detalhes/54242.json": "sha256:4bf4a33c21c8ceec5823efa74b2cce4951a238026769cf19a80ad0aa0df1ee6d",
     "detalhes/54161.json": "sha256:4c5915ed057b468b0daaecd92f40141f9f107dc2299b8bc3d240ed3aa79a1009",
-    "detalhes/54150.json": "sha256:968343a942a5a143fc0aee8dcccdff992f622bb85be7ae2196f55abccc54867b",
+    "detalhes/54150.json": "sha256:11ca53a8e955dc00c5ab2c617ca6fd3d57c289f34f6e0b5e58820abd186fbf4a",
     "detalhes/54141.json": "sha256:4d8d1e7b56d4ac5438fe1cfd365f81e37e19b8778de2f0bd9319b4de5232e6a8",
     "detalhes/54109.json": "sha256:6174ccb7dfdaef65f7958e0bcbb1457dd2bbe07069a1159b048660bc5c0c67fa",
     "detalhes/54087.json": "sha256:42d757bd3451c83d05115b4adba0cf280c0c479e0f02ebe6bb14e1ee47f1aecd",
@@ -393,7 +394,7 @@
     "detalhes/46064.json": "sha256:c36168ada07dd261b1228270d13a84f57848231ef5c222cf00549268f2d7951d",
     "detalhes/46065.json": "sha256:afe5ca6550757e9e801a0f68c9e007056b6d5d5f9e1087a7bc1444e816a1a884",
     "detalhes/46066.json": "sha256:12bcd7c6019113d4d1fb3ee29e99a008e1c36136700f2e34019a198e255fda94",
-    "historico-alteracoes.json": "sha256:b16648aefbd70325033815e0e820b4f439e53a44e95f53926eaabb114546885a",
-    "cnpj.json": "sha256:9fdb75220ad02a9525cc4772a69b150b570fa416b886efd25b63571abdcfe2f4"
+    "historico-alteracoes.json": "sha256:17ed996fdafab697ff3442f780db1abba32652b0c7587849365c1c6d49ed17a9",
+    "cnpj.json": "sha256:fdb5bef0ade93fb61a144a370426f4b7a2aa840eb08803de3792116242895930"
   }
 }

@@ -1,0 +1,58 @@
+{"codigo":55937,
+"vencedores":[
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"MICHELE FERREIRA CARDOSO","documento":"30.938.826/0001-67","descricao":"BERMUDA - P, M, G, GG E XG UNISSEX","descricao_adicional":"","unidade":"UN","valor_referencia":28.55,"valor_vencedor":28.55,"quantidade":2900},
+{"lote":0,"item":2,"pessoa_fisica":false,"fornecedor":"MICHELE FERREIRA CARDOSO","documento":"30.938.826/0001-67","descricao":"BLUSÃO - MOLETOM P, M, G, GG E XG UNISSEX","descricao_adicional":"","unidade":"UN","valor_referencia":60.2,"valor_vencedor":60.2,"quantidade":2900},
+{"lote":0,"item":3,"pessoa_fisica":false,"fornecedor":"MICHELE FERREIRA CARDOSO","documento":"30.938.826/0001-67","descricao":"CALÇA - P, M, G, GG E XG UNISSEX","descricao_adicional":"","unidade":"UN","valor_referencia":45.51,"valor_vencedor":45.51,"quantidade":2900},
+{"lote":0,"item":4,"pessoa_fisica":false,"fornecedor":"MICHELE FERREIRA CARDOSO","documento":"30.938.826/0001-67","descricao":"CAMISETA - MANGA CURTA P, M, G, GG, XG UNISSEX","descricao_adicional":"","unidade":"UN","valor_referencia":20.38,"valor_vencedor":20.38,"quantidade":5800},
+{"lote":0,"item":5,"pessoa_fisica":false,"fornecedor":"MICHELE FERREIRA CARDOSO","documento":"30.938.826/0001-67","descricao":"CAMISETA - MANGA LONGA P, M, G, GG E XG UNISSEX","descricao_adicional":"","unidade":"UN","valor_referencia":22.39,"valor_vencedor":22.39,"quantidade":5800},
+{"lote":0,"item":6,"pessoa_fisica":false,"fornecedor":"MICHELE FERREIRA CARDOSO","documento":"30.938.826/0001-67","descricao":"JAQUETA - P, M, G, GG E XG UNISSEX","descricao_adicional":"","unidade":"UN","valor_referencia":74.04,"valor_vencedor":74.04,"quantidade":1634},
+{"lote":0,"item":7,"pessoa_fisica":false,"fornecedor":"MICHELE FERREIRA CARDOSO","documento":"30.938.826/0001-67","descricao":"JAQUETA","descricao_adicional":"","unidade":"UN","valor_referencia":76.54,"valor_vencedor":76.54,"quantidade":1266}
+]
+,"itens":[
+{"lote":0,"item":1,"descricao":"BERMUDA - P, M, G, GG E XG UNISSEX","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":2900,"valor_referencia":28.55},
+{"lote":0,"item":2,"descricao":"BLUSÃO - MOLETOM P, M, G, GG E XG UNISSEX","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":2900,"valor_referencia":60.2},
+{"lote":0,"item":3,"descricao":"CALÇA - P, M, G, GG E XG UNISSEX","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":2900,"valor_referencia":45.51},
+{"lote":0,"item":4,"descricao":"CAMISETA - MANGA CURTA P, M, G, GG, XG UNISSEX","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":5800,"valor_referencia":20.38},
+{"lote":0,"item":5,"descricao":"CAMISETA - MANGA LONGA P, M, G, GG E XG UNISSEX","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":5800,"valor_referencia":22.39},
+{"lote":0,"item":6,"descricao":"JAQUETA - P, M, G, GG E XG UNISSEX","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":1634,"valor_referencia":74.04},
+{"lote":0,"item":7,"descricao":"JAQUETA","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":1266,"valor_referencia":76.54}
+]
+,"anexos":[
+{"sequencia":1,"data":"2026-12-03","tipo":"Pesquisa de mercado demonstrando a vantagem econômica","fase":"Fase Interna","link_publico":"9b4abbd2-c7d4-412e-858f-d818cc99380e"},
+{"sequencia":2,"data":"2026-12-03","tipo":"Pesquisa de mercado demonstrando a vantagem econômica","fase":"Fase Interna","link_publico":"f68a16cb-bc37-4d19-a2a0-1adab2dbd999"},
+{"sequencia":3,"data":"2026-12-03","tipo":"Pesquisa de mercado demonstrando a vantagem econômica","fase":"Fase Interna","link_publico":"39284054-9cdb-47c6-8dfd-df5f2e54cdbd"},
+{"sequencia":4,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"0bf4057a-704b-4863-af51-ed2af55b2490"},
+{"sequencia":5,"data":"2026-12-03","tipo":"Ata de registro de preços","fase":"Fase Interna","link_publico":"6ead33da-56ee-4408-b420-fe8c67b160bc"},
+{"sequencia":6,"data":"2026-12-03","tipo":"Edital e anexos da licitação realizada por outro órgão","fase":"Fase Interna","link_publico":"87ff4f07-34de-41c9-9aad-45f2a5086157"},
+{"sequencia":7,"data":"2026-12-03","tipo":"Edital e anexos da licitação realizada por outro órgão","fase":"Fase Interna","link_publico":"bbb34ff8-3224-4c05-9035-64347f9f5955"},
+{"sequencia":8,"data":"2026-12-03","tipo":"Edital e anexos da licitação realizada por outro órgão","fase":"Fase Interna","link_publico":"28f3bbdd-5a1f-47a8-9e72-1cb5d2b1232c"},
+{"sequencia":9,"data":"2026-12-03","tipo":"Edital e anexos da licitação realizada por outro órgão","fase":"Fase Interna","link_publico":"ce695f7a-7157-4e65-9962-a8d2c6c6dbde"},
+{"sequencia":10,"data":"2026-12-03","tipo":"Proposta do fornecedor contratado (orçamento e preço)","fase":"Fase Interna","link_publico":"8c663ef7-8fe3-461a-b647-ff60f3134323"},
+{"sequencia":11,"data":"2026-12-03","tipo":"Autorização do órgão gerenciador","fase":"Fase Interna","link_publico":"e4e00280-b10a-4946-91db-709d6bb07295"},
+{"sequencia":12,"data":"2026-12-03","tipo":"Proposta do fornecedor contratado (orçamento e preço)","fase":"Fase Interna","link_publico":"0eb0fdf0-5cb4-4d4f-a488-8bcfcbea0adf"},
+{"sequencia":13,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"21e8dc5c-7810-4992-9319-34626659fd58"},
+{"sequencia":14,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"d381620a-7fd0-4975-9214-5a15e46a3e0f"},
+{"sequencia":15,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"ebcfedb5-424d-4e25-bae0-4acc6739e5f6"},
+{"sequencia":16,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"864df5ae-560e-4d92-91d4-4ecdcc2b901c"},
+{"sequencia":17,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"8970836c-b63a-4b0a-ad74-611af4e21a05"},
+{"sequencia":18,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"63ad0f21-3742-4227-a9cc-a2b3f74ae502"},
+{"sequencia":19,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"bd77139b-e817-4deb-ade2-08596169fd3d"},
+{"sequencia":20,"data":"2026-12-03","tipo":"Pesquisa de mercado demonstrando a vantagem econômica","fase":"Fase Interna","link_publico":"a1f104bc-d059-4061-bce9-2c6c02c3f3e1"},
+{"sequencia":21,"data":"2026-11-30","tipo":"ETP","fase":"Fase Interna","link_publico":"3482c1b6-41a4-4d9f-ae74-f5ca33095a86"},
+{"sequencia":22,"data":"2026-11-30","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"2d617603-30b8-423f-b03a-3c6ba4eb1e68"},
+{"sequencia":23,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"5e0874c8-00bf-40fc-9a71-77910a427b41"},
+{"sequencia":24,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"88f95d4c-87d1-46b4-a07c-4ed86e731eeb"},
+{"sequencia":25,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"b708d669-f947-45b9-a281-8c067f58c753"},
+{"sequencia":26,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"a3e68fc7-4908-446d-9c13-f654b7632887"},
+{"sequencia":27,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"214bac38-2c52-45f7-a38b-711496ca1842"},
+{"sequencia":28,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"932c25fc-ec5c-4298-b1e0-d8f2a7219f80"},
+{"sequencia":29,"data":"2026-12-03","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"22e18ee3-0099-44f5-8ee7-172f79df7957"},
+{"sequencia":30,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"0953dc6a-1b95-44a2-8d0e-0d414ca71a67"},
+{"sequencia":31,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"f89cde1d-de36-4379-a99f-a4768e9e2e10"},
+{"sequencia":32,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"49f24f1d-0d53-499b-a961-756f5f7353e2"},
+{"sequencia":33,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"f3748612-9aa8-499b-bdd5-a1986111abee"},
+{"sequencia":34,"data":"2026-12-04","tipo":"Extrato de adesão a registro de preços","fase":"Publicação","link_publico":"e360a5a4-2887-4c3f-944a-634d6786189d"},
+{"sequencia":35,"data":"2026-12-04","tipo":"Extrato de adesão a registro de preços","fase":"Publicação","link_publico":"e45ea738-11d4-41bd-af74-03f5752e0513"},
+{"sequencia":36,"data":"2026-12-04","tipo":"Extrato de adesão a registro de preços","fase":"Publicação","link_publico":"e67a5c69-e902-4645-9a86-535f94f850cc"}
+]
+}
