@@ -1,9 +1,9 @@
 {"codigo":46120,
 "vencedores":[
-{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"CLAUDIA S T KORPALSKI  ME","documento":"14.709.827/0001-83","descricao":"COMPRA DE VAGAS DA EDUCAÇÃO INFANTIL","descricao_adicional":null,"unidade":"UN","valor_referencia":36400,"valor_vencedor":36400,"quantidade":22.1}
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"CLAUDIA S T KORPALSKI  ME","documento":"14.709.827/0001-83","descricao":"COMPRA DE VAGAS DA EDUCAÇÃO INFANTIL","descricao_adicional":"<p>Compra de 28 vagas na Educação Infantil, contemplando atendimento de 12 horas diárias, pelo período de 12 meses, podendo ser prorrogado.</p>","unidade":"UN","valor_referencia":36400,"valor_vencedor":36400,"quantidade":22.1}
 ]
 ,"itens":[
-{"lote":0,"item":1,"descricao":"COMPRA DE VAGAS DA EDUCAÇÃO INFANTIL","descricao_adicional":null,"unidade":"UN","quantidade_min":0,"quantidade_max":12,"valor_referencia":36400}
+{"lote":0,"item":1,"descricao":"COMPRA DE VAGAS DA EDUCAÇÃO INFANTIL","descricao_adicional":"<p>Compra de 28 vagas na Educação Infantil, contemplando atendimento de 12 horas diárias, pelo período de 12 meses, podendo ser prorrogado.</p>","unidade":"UN","quantidade_min":0,"quantidade_max":12,"valor_referencia":36400}
 ]
 ,"anexos":[
 {"sequencia":1,"data":"2025-09-25","tipo":"","fase":"Fase Interna","link_publico":"1ff50dd6-c6ce-40a7-a68e-f2a4f9878b14"},

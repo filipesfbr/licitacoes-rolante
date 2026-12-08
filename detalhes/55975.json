@@ -1,0 +1,20 @@
+{"codigo":55975,
+"vencedores":[
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"CIRC DE PAIS E MESTRES DA ESC EST ENS FUND FREI MIGUELINHO","documento":"90.937.012/0001-30","descricao":"CONCESSÃO DE AUXILIO FINANCEIRO","descricao_adicional":null,"unidade":"UN","valor_referencia":10000,"valor_vencedor":10000,"quantidade":1}
+]
+,"itens":[
+{"lote":0,"item":1,"descricao":"CONCESSÃO DE AUXILIO FINANCEIRO","descricao_adicional":null,"unidade":"UN","quantidade_min":0,"quantidade_max":1,"valor_referencia":10000}
+]
+,"anexos":[
+{"sequencia":1,"data":"2026-12-07","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"f34da444-642e-4fc7-bfbd-6234d1ab9548"},
+{"sequencia":2,"data":"2026-12-07","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"00c3faf3-bc63-4431-bec0-3fcd8f2c6de7"},
+{"sequencia":3,"data":"2026-12-07","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"923eddaa-13e9-48ce-9375-3d1f9086340b"},
+{"sequencia":4,"data":"2026-12-07","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"efa1d64f-0614-448d-825c-374c097d1f0e"},
+{"sequencia":5,"data":"2026-12-07","tipo":"Proposta do fornecedor contratado (orçamento e preço)","fase":"Fase Interna","link_publico":"083e8168-7cad-495d-a949-d47cb2dc98f4"},
+{"sequencia":6,"data":"2026-11-30","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"17a5f771-4a12-4c20-b8a3-0ae8eb1e8c1e"},
+{"sequencia":7,"data":"2026-12-07","tipo":"ETP","fase":"Fase Interna","link_publico":"b55dc9d5-32d8-4be0-b9ba-bc0c560894db"},
+{"sequencia":8,"data":"2026-12-07","tipo":"Termo de formalização da inexigibilidade de licitação","fase":"Fase Interna","link_publico":"1af719f5-1706-48c2-ba5a-21709388df6e"},
+{"sequencia":9,"data":"2026-12-07","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"8339e12a-d1b3-4ed5-879e-8e0f7a81520c"},
+{"sequencia":10,"data":"2026-12-08","tipo":"Comprovante de publicação do extrato da inexigibilidade","fase":"Publicação","link_publico":"c561caf3-cf92-4a4a-aa2f-61c6b874fc53"}
+]
+}

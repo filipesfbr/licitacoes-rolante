@@ -1,0 +1,18 @@
+{"codigo":55983,
+"vencedores":[
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"D2 CONSULTORIA E NEGÓCIOS LTDA.","documento":"53.018.874/0001-32","descricao":"SERVIÇOS DE DIAGRAMAÇÃO, EDITORAÇÃO, IMPRESSÃO E ENTREGA DE REVISTA INFORMATIVA MUNICIPAL","descricao_adicional":"","unidade":"UN","valor_referencia":29300,"valor_vencedor":29300,"quantidade":1}
+]
+,"itens":[
+{"lote":0,"item":1,"descricao":"SERVIÇOS DE DIAGRAMAÇÃO, EDITORAÇÃO, IMPRESSÃO E ENTREGA DE REVISTA INFORMATIVA MUNICIPAL","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":1,"valor_referencia":29300}
+]
+,"anexos":[
+{"sequencia":1,"data":"2026-12-07","tipo":"Proposta do fornecedor contratado (orçamento e preço)","fase":"Fase Interna","link_publico":"52d0965f-f844-4e92-9c4f-3a9036d29478"},
+{"sequencia":2,"data":"2026-12-07","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"b80f2d51-2053-4e6b-a244-db89f39d4d11"},
+{"sequencia":3,"data":"2026-12-07","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"82bb720b-d8bd-4488-98ba-9d8e6939267e"},
+{"sequencia":4,"data":"2026-12-07","tipo":"ETP","fase":"Fase Interna","link_publico":"b32b6be4-2e5e-4766-ad74-c7cad1b848b8"},
+{"sequencia":5,"data":"2026-12-07","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"6f0e351d-88d5-4aa5-9f9b-c96b5c10147c"},
+{"sequencia":6,"data":"2026-12-07","tipo":"Termo de formalização da dispensa de licitação","fase":"Fase Interna","link_publico":"603dfa0c-00e1-43fb-8b07-1ac67349ab1f"},
+{"sequencia":7,"data":"2026-12-07","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"443c6a6c-91b7-4cb2-a698-1879563ae2f6"},
+{"sequencia":8,"data":"2026-12-08","tipo":"Comprovante de publicação do extrato da dispensa","fase":"Publicação","link_publico":"26d21575-6557-4e90-ba2f-97d1338d5a02"}
+]
+}

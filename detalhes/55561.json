@@ -1,5 +1,7 @@
 {"codigo":55561,
-"vencedores":[]
+"vencedores":[
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"SAN FRANCISCO CONSTRUTORA E PRE-MOLDADO LTDA","documento":"61.674.119/0001-34","descricao":"CONTRATAÇÃO DE EMPRESA ESPECIALIZADA, PARA REFORMA DA EMEI ACOLHER","descricao_adicional":"<p>Servi&ccedil;os de reforma e adequa&ccedil;&atilde;o da Escola Municipal de Educa&ccedil;&atilde;o Infantil &ndash; EMEI Acolher, localizada na Rua Engenheiro Alcindo Trindade, n&ordm; 295, Bairro Centro, Rolante /RS, contemplando interven&ccedil;&otilde;es na edifica&ccedil;&atilde;o existente, melhorias nas instala&ccedil;&otilde;es prediais, adequa&ccedil;&otilde;es de acessibilidade e seguran&ccedil;a, bem como servi&ccedil;os nas &aacute;reas externas e de paisagismo, tendo como &aacute;rea total a reformar 206,90 m&sup2;.</p>\n","unidade":"UN","valor_referencia":295749.83,"valor_vencedor":270500,"quantidade":1}
+]
 ,"itens":[
 {"lote":0,"item":1,"descricao":"CONTRATAÇÃO DE EMPRESA ESPECIALIZADA, PARA REFORMA DA EMEI ACOLHER","descricao_adicional":"<p>Servi&ccedil;os de reforma e adequa&ccedil;&atilde;o da Escola Municipal de Educa&ccedil;&atilde;o Infantil &ndash; EMEI Acolher, localizada na Rua Engenheiro Alcindo Trindade, n&ordm; 295, Bairro Centro, Rolante /RS, contemplando interven&ccedil;&otilde;es na edifica&ccedil;&atilde;o existente, melhorias nas instala&ccedil;&otilde;es prediais, adequa&ccedil;&otilde;es de acessibilidade e seguran&ccedil;a, bem como servi&ccedil;os nas &aacute;reas externas e de paisagismo, tendo como &aacute;rea total a reformar 206,90 m&sup2;.</p>\n","unidade":"UN","quantidade_min":0,"quantidade_max":1,"valor_referencia":295749.83}
 ]
@@ -43,6 +45,23 @@
 {"sequencia":37,"data":"2026-11-09","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"56d69bcd-e3cc-47c6-9e12-7d3118243d7b"},
 {"sequencia":38,"data":"2026-11-09","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"8f1266b9-933d-4fde-8e23-00a14d8d6d9d"},
 {"sequencia":39,"data":"2026-11-09","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"4236344c-fb7d-4fe3-a6fc-fcf43e74a41f"},
-{"sequencia":40,"data":"2026-11-09","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"94eb4f0d-f18f-4be9-914e-7cf495c62bdd"}
+{"sequencia":40,"data":"2026-11-09","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"94eb4f0d-f18f-4be9-914e-7cf495c62bdd"},
+{"sequencia":41,"data":"2026-11-26","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/qcf6naytgacs04gmu9jb_PROPOSTA%20E%20HABILITA%C3%87%C3%83O.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261208T221330Z&X-Amz-SignedHeaders=host&X-Amz-Signature=fa1165cf5c4a0c138fb224d4b9f5f625098784c585d41ae6e8fffa28a5078b87"},
+{"sequencia":42,"data":"2026-11-26","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/7grdu0qf5vbsgdaj1qze_Proposta%20Corrigida.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261208T221330Z&X-Amz-SignedHeaders=host&X-Amz-Signature=d055a82c8ba9b6d80084b1561f38d58c6f0588ddc113a0cb8c1e216caf62d276"},
+{"sequencia":43,"data":"2026-11-27","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"fb13b335-5918-4bc6-a22e-6a17c6335537"},
+{"sequencia":44,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/jqtj96dxds4x7trcsgq1_Planilhas_Edit%C3%A1vel_abrir%20simult%C3%A2neamente.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261208T221331Z&X-Amz-SignedHeaders=host&X-Amz-Signature=3a65919190ac2905bdd4cb735210c0b151c30c65810fc4a0b784b0acacac49e4"},
+{"sequencia":45,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"da55ebbd-30e5-4055-8468-c0070310782a"},
+{"sequencia":46,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"cfb0d093-c6c6-429c-b39e-a774ccfee0f3"},
+{"sequencia":47,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"b6cb59ee-cf73-4c33-93e5-c5af8d73b414"},
+{"sequencia":48,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/s8mnfoorvy2mizgqjsme_Anexos%20EC%2021-2026.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261208T221331Z&X-Amz-SignedHeaders=host&X-Amz-Signature=42b874273d4de28623feb6b4c8558089311bf60d2f236014f6e3f2f2fb8eaeb0"},
+{"sequencia":49,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/un52bgvvlz9ei73m5dlc_IMAGENS%20ACOLHER.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261208%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261208T221331Z&X-Amz-SignedHeaders=host&X-Amz-Signature=82bb27f02ba1613aea5c178d40ec87bfa02a07290492746b3133bd5a5c2d870c"},
+{"sequencia":50,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"3f0209e5-a390-454c-a45c-807fe40ceb2d"},
+{"sequencia":51,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"d4eeae67-9bbb-43e3-a54d-5353da22cb6a"},
+{"sequencia":52,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"c1041cfc-e5e8-4018-850c-73e2230386dc"},
+{"sequencia":53,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"390a62ef-750c-4ed8-add1-9a687a9250dd"},
+{"sequencia":54,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"288622ba-4c68-438f-91b9-aab80e1d45db"},
+{"sequencia":55,"data":null,"tipo":"Atas do RDC (propostas/lances/habilitação)","fase":"Habilitação/Propostas","link_publico":"4e888a81-c640-4543-9734-a3a7cc5ee031"},
+{"sequencia":56,"data":null,"tipo":"Adjudicação","fase":"Adjudicação/Homologação","link_publico":"e3dbb042-684d-495d-88ec-1879763dd3b4"},
+{"sequencia":57,"data":null,"tipo":"Homologação","fase":"Adjudicação/Homologação","link_publico":"87c26fa7-884d-4887-94c6-0013317101b4"}
 ]
 }

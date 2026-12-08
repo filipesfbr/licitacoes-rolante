@@ -1,11 +1,11 @@
 {"codigo":55786,
 "vencedores":[
-{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"ANDERANI MARTINS DENTAL LAB LTDA","documento":"45.831.482/0001-60","descricao":"PRÓTESE TOTAL COMPLETA - PT","descricao_adicional":null,"unidade":"UN","valor_referencia":370,"valor_vencedor":370,"quantidade":43},
-{"lote":0,"item":2,"pessoa_fisica":false,"fornecedor":"ANDERANI MARTINS DENTAL LAB LTDA","documento":"45.831.482/0001-60","descricao":"PRÓTESE PARCIAL REMOVÍVEL COMPLETA - PPR","descricao_adicional":null,"unidade":"UN","valor_referencia":370,"valor_vencedor":370,"quantidade":30}
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"ANDERANI MARTINS DENTAL LAB LTDA","documento":"45.831.482/0001-60","descricao":"PRÓTESE TOTAL COMPLETA - PT","descricao_adicional":"","unidade":"UN","valor_referencia":370,"valor_vencedor":370,"quantidade":43},
+{"lote":0,"item":2,"pessoa_fisica":false,"fornecedor":"ANDERANI MARTINS DENTAL LAB LTDA","documento":"45.831.482/0001-60","descricao":"PRÓTESE PARCIAL REMOVÍVEL COMPLETA - PPR","descricao_adicional":"","unidade":"UN","valor_referencia":370,"valor_vencedor":370,"quantidade":30}
 ]
 ,"itens":[
-{"lote":0,"item":1,"descricao":"PRÓTESE TOTAL COMPLETA - PT","descricao_adicional":null,"unidade":"UN","quantidade_min":0,"quantidade_max":43,"valor_referencia":370},
-{"lote":0,"item":2,"descricao":"PRÓTESE PARCIAL REMOVÍVEL COMPLETA - PPR","descricao_adicional":null,"unidade":"UN","quantidade_min":0,"quantidade_max":30,"valor_referencia":370}
+{"lote":0,"item":1,"descricao":"PRÓTESE TOTAL COMPLETA - PT","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":43,"valor_referencia":370},
+{"lote":0,"item":2,"descricao":"PRÓTESE PARCIAL REMOVÍVEL COMPLETA - PPR","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":30,"valor_referencia":370}
 ]
 ,"anexos":[
 {"sequencia":1,"data":"2026-11-17","tipo":"Proposta do fornecedor contratado (orçamento e preço)","fase":"Fase Interna","link_publico":"b9dd093c-8611-4d01-8a3e-9eae08d2a20e"},
