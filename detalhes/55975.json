@@ -1,9 +1,9 @@
 {"codigo":55975,
 "vencedores":[
-{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"CIRC DE PAIS E MESTRES DA ESC EST ENS FUND FREI MIGUELINHO","documento":"90.937.012/0001-30","descricao":"CONCESSÃO DE AUXILIO FINANCEIRO","descricao_adicional":null,"unidade":"UN","valor_referencia":10000,"valor_vencedor":10000,"quantidade":1}
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"CIRC DE PAIS E MESTRES DA ESC EST ENS FUND FREI MIGUELINHO","documento":"90.937.012/0001-30","descricao":"CONCESSÃO DE AUXILIO FINANCEIRO","descricao_adicional":"","unidade":"UN","valor_referencia":10000,"valor_vencedor":10000,"quantidade":1}
 ]
 ,"itens":[
-{"lote":0,"item":1,"descricao":"CONCESSÃO DE AUXILIO FINANCEIRO","descricao_adicional":null,"unidade":"UN","quantidade_min":0,"quantidade_max":1,"valor_referencia":10000}
+{"lote":0,"item":1,"descricao":"CONCESSÃO DE AUXILIO FINANCEIRO","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":1,"valor_referencia":10000}
 ]
 ,"anexos":[
 {"sequencia":1,"data":"2026-12-07","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"f34da444-642e-4fc7-bfbd-6234d1ab9548"},

@@ -1,9 +1,9 @@
 {"codigo":46067,
 "vencedores":[
-{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"ASSOCIACAO BENEFICENTE EVANGELICA DA FLORESTA IMPERIAL DE NO","documento":"91.695.577/0002-00","descricao":"ACOLHIMENTO INSTITUCIONAL, POR DETERMINAÇÃO JUDICIAL, PARA MENORES, DE 7 A 18 ANOS INCOMPLETOS (MASCULINO/FEMININO).","descricao_adicional":null,"unidade":"UN","valor_referencia":4350,"valor_vencedor":4350,"quantidade":12}
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"ASSOCIACAO BENEFICENTE EVANGELICA DA FLORESTA IMPERIAL DE NO","documento":"91.695.577/0002-00","descricao":"ACOLHIMENTO INSTITUCIONAL, POR DETERMINAÇÃO JUDICIAL, PARA MENORES, DE 7 A 18 ANOS INCOMPLETOS (MASCULINO/FEMININO).","descricao_adicional":null,"unidade":"UN","valor_referencia":4350,"valor_vencedor":4350,"quantidade":18}
 ]
 ,"itens":[
-{"lote":0,"item":1,"descricao":"ACOLHIMENTO INSTITUCIONAL, POR DETERMINAÇÃO JUDICIAL, PARA MENORES, DE 7 A 18 ANOS INCOMPLETOS (MASCULINO/FEMININO).","descricao_adicional":null,"unidade":"UN","quantidade_min":0,"quantidade_max":6,"valor_referencia":4350}
+{"lote":0,"item":1,"descricao":"ACOLHIMENTO INSTITUCIONAL, POR DETERMINAÇÃO JUDICIAL, PARA MENORES, DE 7 A 18 ANOS INCOMPLETOS (MASCULINO/FEMININO).","descricao_adicional":null,"unidade":"UN","quantidade_min":0,"quantidade_max":18,"valor_referencia":4350}
 ]
 ,"anexos":[
 {"sequencia":1,"data":"2025-12-22","tipo":"","fase":"Fase Interna","link_publico":"cdce4fd3-3de3-4779-b319-7fcf2bd88e86"},
