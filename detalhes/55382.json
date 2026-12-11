@@ -1,11 +1,11 @@
 {"codigo":55382,
 "vencedores":[
-{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"DJONY GEIB ME","documento":"91.319.897/0001-76","descricao":"SERVIÇOS DE SOLDA MIG","descricao_adicional":"","unidade":"H","valor_referencia":162.1466667,"valor_vencedor":80,"quantidade":1500},
-{"lote":0,"item":2,"pessoa_fisica":false,"fornecedor":"DJONY GEIB ME","documento":"91.319.897/0001-76","descricao":"SERVIÇOS DE TORNO","descricao_adicional":"","unidade":"H","valor_referencia":126.2166667,"valor_vencedor":60,"quantidade":1300}
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"DJONY GEIB ME","documento":"91.319.897/0001-76","descricao":"SERVIÇOS DE SOLDA MIG","descricao_adicional":"","unidade":"H","valor_referencia":162.1466,"valor_vencedor":80,"quantidade":1500},
+{"lote":0,"item":2,"pessoa_fisica":false,"fornecedor":"DJONY GEIB ME","documento":"91.319.897/0001-76","descricao":"SERVIÇOS DE TORNO","descricao_adicional":"","unidade":"H","valor_referencia":126.2166,"valor_vencedor":60,"quantidade":1300}
 ]
 ,"itens":[
-{"lote":0,"item":1,"descricao":"SERVIÇOS DE SOLDA MIG","descricao_adicional":"","unidade":"H","quantidade_min":0,"quantidade_max":1500,"valor_referencia":162.1466667},
-{"lote":0,"item":2,"descricao":"SERVIÇOS DE TORNO","descricao_adicional":"","unidade":"H","quantidade_min":0,"quantidade_max":1300,"valor_referencia":126.2166667}
+{"lote":0,"item":1,"descricao":"SERVIÇOS DE SOLDA MIG","descricao_adicional":"","unidade":"H","quantidade_min":0,"quantidade_max":1500,"valor_referencia":162.1466},
+{"lote":0,"item":2,"descricao":"SERVIÇOS DE TORNO","descricao_adicional":"","unidade":"H","quantidade_min":0,"quantidade_max":1300,"valor_referencia":126.2166}
 ]
 ,"anexos":[
 {"sequencia":1,"data":"2026-10-01","tipo":"ETP","fase":"Fase Interna","link_publico":"5bd3a095-07fa-4bd5-9233-7a3506ffc5ac"},

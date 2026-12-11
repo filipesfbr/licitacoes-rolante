@@ -18,5 +18,8 @@
 {"detectado_em":"2026-12-08","codigo":55732,"ano":2026,"campo":"status","antes":"Em Andamento","depois":"Encerramento"},
 {"detectado_em":"2026-12-08","codigo":55732,"ano":2026,"campo":"total","antes":0,"depois":26150},
 {"detectado_em":"2026-12-09","codigo":46067,"ano":2025,"campo":"total","antes":52200,"depois":78300},
-{"detectado_em":"2026-12-09","codigo":46067,"ano":2025,"campo":"valor_referencia","antes":26100,"depois":78300}
+{"detectado_em":"2026-12-09","codigo":46067,"ano":2025,"campo":"valor_referencia","antes":26100,"depois":78300},
+{"detectado_em":"2026-12-11","codigo":55712,"ano":2026,"campo":"status","antes":"Em Andamento","depois":"Encerramento"},
+{"detectado_em":"2026-12-11","codigo":55712,"ano":2026,"campo":"total","antes":0,"depois":258990},
+{"detectado_em":"2026-12-11","codigo":55382,"ano":2026,"campo":"valor_referencia","antes":407301.67,"depois":407301.48}
 ]
