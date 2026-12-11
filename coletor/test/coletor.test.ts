@@ -175,6 +175,18 @@ describe('api', () => {
     const depois = (async () => new Response(n++ ? JSON.stringify({ status: true, data: [], recordsTotal: 0 }) : '<html>')) as typeof fetch;
     await expect(criarApi(fonte, { fetch: depois, esperar: async () => {} }).itens(1)).resolves.toEqual([]);
   });
+  it('status "error" do portal tenta de novo e depois falha', async () => {
+    let chamadas = 0;
+    const erro = (async () => (chamadas++, new Response(JSON.stringify({ status: 'error', data: null })))) as typeof fetch;
+    await expect(criarApi(fonte, { fetch: erro, esperar: async () => {} }).itens(1)).rejects.toThrow('ListaItensDetalhesLicitacao: status "error"');
+    expect(chamadas).toBe(3);
+
+    let n = 0;
+    const depois = (async () =>
+      new Response(JSON.stringify(n++ ? { status: 'success', data: [], recordsTotal: 0 } : { status: 'error', data: null }))) as typeof fetch;
+    await expect(criarApi(fonte, { fetch: depois, esperar: async () => {} }).itens(1)).resolves.toEqual([]);
+    expect(n).toBe(2);
+  });
   it('data nula com recordsTotal 0 é lista vazia', async () => {
     const api = criarApi(fonte, { fetch: resposta({ status: true, data: null, recordsTotal: 0 }), esperar: async () => {} });
     await expect(api.itens(1)).resolves.toEqual([]);
