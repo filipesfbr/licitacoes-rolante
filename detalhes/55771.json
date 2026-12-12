@@ -1,5 +1,7 @@
 {"codigo":55771,
-"vencedores":[]
+"vencedores":[
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"I F INSTALACOES DE ENERGIA SOLAR LTDA","documento":"54.464.211/0001-04","descricao":"CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO E INSTALAÇÃO DE PAINÉIS FOTOVOLTAICOS NOS PRÉDIOS PÚBLICOS PARA PRODUÇÃO DE ENERGIA ELÉTRICA","descricao_adicional":"","unidade":"UN","valor_referencia":105480,"valor_vencedor":89000,"quantidade":1}
+]
 ,"itens":[
 {"lote":0,"item":1,"descricao":"CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO E INSTALAÇÃO DE PAINÉIS FOTOVOLTAICOS NOS PRÉDIOS PÚBLICOS PARA PRODUÇÃO DE ENERGIA ELÉTRICA","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":1,"valor_referencia":105480}
 ]
@@ -22,6 +24,20 @@
 {"sequencia":16,"data":"2026-11-18","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"408f32e4-f077-47f6-a160-111863f4c957"},
 {"sequencia":17,"data":"2026-11-18","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"9e57af82-7afb-4ab1-8f7f-b298d4edd8bb"},
 {"sequencia":18,"data":"2026-11-18","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"84f6f034-82c3-46e5-98aa-04a8e84b488d"},
-{"sequencia":19,"data":"2026-11-18","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"a0847580-ff2e-4447-94e6-917a5f1512b2"}
+{"sequencia":19,"data":"2026-11-18","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"a0847580-ff2e-4447-94e6-917a5f1512b2"},
+{"sequencia":20,"data":"2026-12-04","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/q3jupb7xmg3sl59r8qvu_Proposta%20Comercial.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261212%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261212T034240Z&X-Amz-SignedHeaders=host&X-Amz-Signature=b0329f7aeada7fa6615863a45c11dd9f56bdef00c48440ea98cd3a753f6f7c12"},
+{"sequencia":21,"data":"2026-12-04","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/y556u1x4kz86oin2r5id_Habilita%C3%A7%C3%A3o.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261212%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261212T034240Z&X-Amz-SignedHeaders=host&X-Amz-Signature=a4d9a67f88b2b3c617f2212382cf01b51f0d9b1b78aa912534fe847d759dc410"},
+{"sequencia":22,"data":"2026-12-09","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"68723082-3fee-4121-bd25-7f73232fe35c"},
+{"sequencia":23,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"0e36a36e-d7d2-46eb-b678-5c3bc08022af"},
+{"sequencia":24,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"d9da3fd9-d754-4183-b115-649c46f59928"},
+{"sequencia":25,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/x4fwnu03gi9cz53ucm4f_Anexos%20PE%2040-2026.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261212%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261212T034242Z&X-Amz-SignedHeaders=host&X-Amz-Signature=499c97dc5f08b9f72773add52ca95e8a619586c05f8811d00d9146d19d278d45"},
+{"sequencia":26,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"c628a4b4-c4b0-4a3f-803d-e8fad5ed8a36"},
+{"sequencia":27,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"e6f79d6c-3988-4c25-bc25-93e3f1244dd6"},
+{"sequencia":28,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"0de12bd3-78a6-49bf-9b71-d217fbc932c4"},
+{"sequencia":29,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"bc6136b8-f2b7-45b8-89c5-9259ed0861ee"},
+{"sequencia":30,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"7e4df763-2163-44c6-b917-201296db828b"},
+{"sequencia":31,"data":null,"tipo":"Atas do RDC (propostas/lances/habilitação)","fase":"Habilitação/Propostas","link_publico":"84ca7a99-e50f-4c75-aec8-3eb560e3b810"},
+{"sequencia":32,"data":null,"tipo":"Adjudicação","fase":"Adjudicação/Homologação","link_publico":"7dab7ec0-2dd7-4e50-ac8e-3201d7b10e6d"},
+{"sequencia":33,"data":null,"tipo":"Homologação","fase":"Adjudicação/Homologação","link_publico":"b3521132-f46f-4539-8745-30ca1c2a1d74"}
 ]
 }
