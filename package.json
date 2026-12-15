@@ -1,6 +1,6 @@
 {
   "name": "licitacoes-rolante",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "private": true,
   "type": "module",
   "description": "O que a Prefeitura de Rolante-RS está licitando, a situação de cada licitação e quem venceu, com dados do Portal da Transparência. Site independente.",
@@ -18,9 +18,9 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.5",
-    "eslint": "^10.15.0",
-    "globals": "^17.13.0",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",
     "vitest": "^5.1.2"
