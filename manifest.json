@@ -1,6 +1,6 @@
 {
-  "coletado_em": "2026-12-13T23:27:09-03:00",
-  "iniciado_em": "2026-12-13T22:59:40-03:00",
+  "coletado_em": "2026-12-15T05:13:15-03:00",
+  "iniciado_em": "2026-12-15T04:45:08-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "portalLicitacoes": "https://transparencia.abase.com.br/licitacoes/apvqyIT7vjY=",
@@ -23,7 +23,7 @@
     }
   },
   "arquivos": {
-    "licitacoes/2025.json": "sha256:3b243cd0b4ce93fc5c730d3c654038fc250c6b593f8f214fd76845b93c03a372",
+    "licitacoes/2025.json": "sha256:f8f3b390ab578824b177312a3d1010aa41cea6cb1381df03f449a0b699414dab",
     "licitacoes/2026.json": "sha256:209faf21ef508ae988d610df4d3543a2b0f3e76b1eb66bfbd1ea3ea6cd59d476",
     "detalhes/46067.json": "sha256:735ec21aae7d6be058e1d97ac646003b0acc405aa1ef14124e4004a831f47502",
     "detalhes/46068.json": "sha256:ddf61b6da2331c79fea000f56b81aabe0ff596dfc75ed3240df6f82d3e13b0f3",
@@ -40,7 +40,7 @@
     "detalhes/46079.json": "sha256:e8fa9401d6fb756ff8921e868a5b57d139b4d3c752e2f29eca6d155d32e9517a",
     "detalhes/46080.json": "sha256:328c6ef5949f9756e94792648000f7dfacb60c4b92ef2d7acd8f63e3769008c0",
     "detalhes/46081.json": "sha256:32032e80c486afdeca5116ca3ef8642a92c42ada13b2a2c9e8e42f156bdbb007",
-    "detalhes/46082.json": "sha256:750960cca79d588c27dd020c5c4be689f3d8d68beedc1db78dfb0a883a00b204",
+    "detalhes/46082.json": "sha256:320e74913c1730209791733a4197cd59778e502f7cf4aa9af758f7cdb7548002",
     "detalhes/46083.json": "sha256:8e0f2d6190790ef264b9b800c2e0f5e2ed3272ec352c4516eeec82aaf60aafa8",
     "detalhes/46084.json": "sha256:4b2fbc52c220a0e65d207f3cc0b7c533a44f3ffdb7c03b18fd29455af43da9d3",
     "detalhes/46085.json": "sha256:5adbf911b4bcc90b9d53fe2d7d8dbda9b257ffabe546956b9d9e89a44c235f58",
@@ -71,7 +71,7 @@
     "detalhes/46110.json": "sha256:45233adacc3044e0030fd6682477b4019f47383c5ee45e7c8232d928bafa6835",
     "detalhes/46111.json": "sha256:1254bd1cffd1ff825ba5d51a8a0f40e09016dab1501a8b62810f85e02d77823f",
     "detalhes/46112.json": "sha256:dff6eee849b683f337ff3c95c0cce25192d4fa476b1a1c7f59eeb446bf15c604",
-    "detalhes/46113.json": "sha256:e59cda025fabb18f66ee2aa4ba7b7f0edf76eeaa160ea01e193d2bfeb3ebd92a",
+    "detalhes/46113.json": "sha256:4b9fcd370063d83d8136e4bfdc29aa031d33b6631e5b5df6a0d2103c0c68ff0f",
     "detalhes/46114.json": "sha256:b87cfe83d34573db19ab367726d7ca87c579b624561f1977770988f142c366e7",
     "detalhes/46115.json": "sha256:73ade3229d364af7f0d1707593a8e9c02b8cf4d991f74f66c5a3f97bed03d280",
     "detalhes/46116.json": "sha256:1c4d3ca360755d9d51f0b3c72da0a0dad9f5da8a7c4066a34de46b2db21f748f",
@@ -210,7 +210,7 @@
     "detalhes/46252.json": "sha256:695d6d9eb0d1b50906426f077a998495b5b32b1ef053bf126dd96a82e632bc46",
     "detalhes/46254.json": "sha256:acc98f27719bd48073d7770173a7b05c4a92fdb283953305227fe911cc371183",
     "detalhes/46256.json": "sha256:d0afaa0beb930d4e55d92ab49698289b1d51c366a22ff9f22b3c95344c995c8d",
-    "detalhes/56039.json": "sha256:c42260e94c6a257a5ee9a7a280dfff2131dbfefef1b4ade9ca2eb01e6a828874",
+    "detalhes/56039.json": "sha256:c0fb93be80b62068950d381a1f5c57162ac3760b731db463d848c58f209a5d18",
     "detalhes/55983.json": "sha256:0d3d2db94e9ebd4b2082466bb804568aa047c1a2bf32796655fadb96a9090605",
     "detalhes/55976.json": "sha256:21e7f98c78b1a8a4c80f395aa018de276908d777847897e43748b4b0cd407b85",
     "detalhes/55975.json": "sha256:50e0c82c234272d2af1cd823bef0ca49d749a25cdb70f5587b7ff526b17e2858",
@@ -399,7 +399,7 @@
     "detalhes/46064.json": "sha256:c36168ada07dd261b1228270d13a84f57848231ef5c222cf00549268f2d7951d",
     "detalhes/46065.json": "sha256:afe5ca6550757e9e801a0f68c9e007056b6d5d5f9e1087a7bc1444e816a1a884",
     "detalhes/46066.json": "sha256:12bcd7c6019113d4d1fb3ee29e99a008e1c36136700f2e34019a198e255fda94",
-    "historico-alteracoes.json": "sha256:2c7bc53df6076808e5044c16f3b5915fc979713fa3671ecf775269fc4efe047a",
+    "historico-alteracoes.json": "sha256:4ed4bbe0fc4a74a5ebd747ebce5a7b3f1978b11b9adb614499e821373836657a",
     "cnpj.json": "sha256:d51c6292104ab95a2a528dc0255a53a8ceb19ba230c7162ced262858d2dda000"
   }
 }
