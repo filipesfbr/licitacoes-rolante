@@ -1,5 +1,9 @@
 {"codigo":55754,
-"vencedores":[]
+"vencedores":[
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"DOIS ZÉ INDÚSTRIA DE PANIFICAÇÃO LTDA - EPP","documento":"94.846.078/0001-75","descricao":"CUCA COM RECHEIO","descricao_adicional":"<p><span style=\"font-size:12px\">CUCA COM RECHEIOS DIVERSOS, EMBALADA, DESCRI&Ccedil;&Atilde;O DOS INGREDIENTES,&nbsp; PESO, DATA DE VALIDADE E FABRICA&Ccedil;&Atilde;O NO ROTULO, COM PESO APROXIMADO DE 800 GRAMAS</span></p>\n","unidade":"UN","valor_referencia":20.75,"valor_vencedor":9.49,"quantidade":210},
+{"lote":0,"item":2,"pessoa_fisica":false,"fornecedor":"DOIS ZÉ INDÚSTRIA DE PANIFICAÇÃO LTDA - EPP","documento":"94.846.078/0001-75","descricao":"CUCA SEM RECHEIO","descricao_adicional":"<p>CUCA SEM RECHEIO, COM PESO APROXIMADO DE 800 GRAMAS, EMBALADA, COM DESCRI&Ccedil;&Atilde;O DE INGREDIENTES, DATA DE FABRICA&Ccedil;&Atilde;O E VALIDADE IMPRESSA&nbsp; NO ROTULO&nbsp;</p>\n","unidade":"UN","valor_referencia":14.3,"valor_vencedor":5.69,"quantidade":560},
+{"lote":0,"item":3,"pessoa_fisica":false,"fornecedor":"DOIS ZÉ INDÚSTRIA DE PANIFICAÇÃO LTDA - EPP","documento":"94.846.078/0001-75","descricao":"LANCHE","descricao_adicional":"<p>Lanche embalado em embalagem pl&aacute;stica contendo : 1 fatia de bolo (100 gr),&nbsp; 1 fatia de pizza (100 gr),2 pasteis ( 30gr cada), 1 cachorro quente ,&nbsp; (p&atilde;o de 50 gr.,com salsicha picada, molho e batata palha) e 2 canap&eacute;s(maionese, picles e frios) de 25gr. cada.</p>\n","unidade":"UN","valor_referencia":13.16,"valor_vencedor":12.37,"quantidade":2500}
+]
 ,"itens":[
 {"lote":0,"item":1,"descricao":"CUCA COM RECHEIO","descricao_adicional":"<p><span style=\"font-size:12px\">CUCA COM RECHEIOS DIVERSOS, EMBALADA, DESCRI&Ccedil;&Atilde;O DOS INGREDIENTES,&nbsp; PESO, DATA DE VALIDADE E FABRICA&Ccedil;&Atilde;O NO ROTULO, COM PESO APROXIMADO DE 800 GRAMAS</span></p>\n","unidade":"UN","quantidade_min":0,"quantidade_max":210,"valor_referencia":20.75},
 {"lote":0,"item":2,"descricao":"CUCA SEM RECHEIO","descricao_adicional":"<p>CUCA SEM RECHEIO, COM PESO APROXIMADO DE 800 GRAMAS, EMBALADA, COM DESCRI&Ccedil;&Atilde;O DE INGREDIENTES, DATA DE FABRICA&Ccedil;&Atilde;O E VALIDADE IMPRESSA&nbsp; NO ROTULO&nbsp;</p>\n","unidade":"UN","quantidade_min":0,"quantidade_max":560,"valor_referencia":14.3},
@@ -14,6 +18,18 @@
 {"sequencia":6,"data":"2026-11-19","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"7f8d94a9-d90c-4784-8079-d510d53f3565"},
 {"sequencia":7,"data":"2026-11-19","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"58145700-7cdb-40d8-9a32-6bb71cc0bb72"},
 {"sequencia":8,"data":"2026-11-19","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"485fe1d8-0abf-4f24-98e3-40f33b003a7d"},
-{"sequencia":9,"data":"2026-11-19","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"31f14f85-b194-4867-9c36-dae92d391bb3"}
+{"sequencia":9,"data":"2026-11-19","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"31f14f85-b194-4867-9c36-dae92d391bb3"},
+{"sequencia":10,"data":"2026-12-07","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"dfc4955a-659d-47ac-9aee-8f25cd898bbd"},
+{"sequencia":11,"data":"2026-12-10","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"63a86352-4745-482f-a8fc-aafc510c27b0"},
+{"sequencia":12,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"9b1577b5-d3a0-48bc-8baa-6749ceace4cc"},
+{"sequencia":13,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"ea8ee59d-cf37-42a6-8c09-ac4d10b7046e"},
+{"sequencia":14,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"84eb9406-deda-45a4-8751-f97075547bdc"},
+{"sequencia":15,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"113bfbf3-5478-4bf8-9d51-1fc74b103fe0"},
+{"sequencia":16,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"73ea9560-95db-46e0-a0e7-59c045a102b3"},
+{"sequencia":17,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"c002fcdf-5b0d-463f-bf60-4fdd85369955"},
+{"sequencia":18,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"569113e7-a9c6-45e7-8bbb-e90d327dd30d"},
+{"sequencia":19,"data":null,"tipo":"Atas do RDC (propostas/lances/habilitação)","fase":"Habilitação/Propostas","link_publico":"04e3a9bd-d3c5-4391-a845-82592dd92d50"},
+{"sequencia":20,"data":null,"tipo":"Adjudicação","fase":"Adjudicação/Homologação","link_publico":"7d7c9ec7-5e2e-4089-a860-18e28c8614db"},
+{"sequencia":21,"data":null,"tipo":"Homologação","fase":"Adjudicação/Homologação","link_publico":"d6b27b8b-67c6-4af6-8f19-0f7c27a6b215"}
 ]
 }

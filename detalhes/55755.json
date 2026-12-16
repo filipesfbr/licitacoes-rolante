@@ -1,5 +1,10 @@
 {"codigo":55755,
-"vencedores":[]
+"vencedores":[
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"ATEXARA TECNOLOGIA E SOLUCOES LTDA","documento":"24.925.253/0001-34","descricao":"VIAGEM DE IDA E VOLTA, PARA TRAMANDAI (176,10 KM)","descricao_adicional":"","unidade":"UN","valor_referencia":2211.76,"valor_vencedor":2211.76,"quantidade":3},
+{"lote":0,"item":2,"pessoa_fisica":false,"fornecedor":"ATEXARA TECNOLOGIA E SOLUCOES LTDA","documento":"24.925.253/0001-34","descricao":"VIAGEM DE IDA E VOLTA PARA PORTO ALEGRE (234 KM)","descricao_adicional":"","unidade":"UN","valor_referencia":2314.4,"valor_vencedor":2314.4,"quantidade":3},
+{"lote":0,"item":3,"pessoa_fisica":false,"fornecedor":"ATEXARA TECNOLOGIA E SOLUCOES LTDA","documento":"24.925.253/0001-34","descricao":"VIAGEM DE IDA E VOLTA PARA GRAMADO (132 KM)","descricao_adicional":"","unidade":"UN","valor_referencia":2121.2,"valor_vencedor":2121.2,"quantidade":3},
+{"lote":0,"item":4,"pessoa_fisica":false,"fornecedor":"ATEXARA TECNOLOGIA E SOLUCOES LTDA","documento":"24.925.253/0001-34","descricao":"VIAGEM IDA E VOLTA PARA ATÉ PARQUE DA CUCA(88KM)CONF.SMDS","descricao_adicional":"","unidade":"UN","valor_referencia":1770.8,"valor_vencedor":1770.8,"quantidade":10}
+]
 ,"itens":[
 {"lote":0,"item":1,"descricao":"VIAGEM DE IDA E VOLTA, PARA TRAMANDAI (176,10 KM)","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":3,"valor_referencia":2211.76},
 {"lote":0,"item":2,"descricao":"VIAGEM DE IDA E VOLTA PARA PORTO ALEGRE (234 KM)","descricao_adicional":"","unidade":"UN","quantidade_min":0,"quantidade_max":3,"valor_referencia":2314.4},
@@ -16,6 +21,39 @@
 {"sequencia":7,"data":"2026-11-19","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"0c4a8536-5fe2-41f7-8e98-736e01215f0a"},
 {"sequencia":8,"data":"2026-11-19","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"d57b2da1-c10d-43dd-8b32-2625d6157cfc"},
 {"sequencia":9,"data":"2026-11-19","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"ce76da59-6781-4aea-b7c5-bdbe39f26cff"},
-{"sequencia":10,"data":"2026-11-19","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"702f8f30-80d0-4561-8871-b19fa1936842"}
+{"sequencia":10,"data":"2026-11-19","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"702f8f30-80d0-4561-8871-b19fa1936842"},
+{"sequencia":11,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"343625d2-a8f4-4575-8914-381ac92ce78f"},
+{"sequencia":12,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"ffb76fde-4220-4467-bcbd-35c8aec61d8f"},
+{"sequencia":13,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"ce5e8da8-aca6-4248-a119-daa41f0d2a67"},
+{"sequencia":14,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"88497d60-4f80-4a08-a917-fe5c1df62b91"},
+{"sequencia":15,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"72f46118-24e6-4361-8893-262d09a69ccc"},
+{"sequencia":16,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"e27f8ba3-c620-47d0-aebf-402f9e998ac1"},
+{"sequencia":17,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"28a329b9-32ee-4223-be04-a6f04f157ab9"},
+{"sequencia":18,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"aa772ded-57a3-4a14-9c1f-4863e9c8efe5"},
+{"sequencia":19,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"b9aadd57-4b8f-4806-81b0-95cf84152a77"},
+{"sequencia":20,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"ac313587-a3c4-4e8e-b4cd-cfb2f320f674"},
+{"sequencia":21,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"55552930-4700-4611-969f-86ce39c9048c"},
+{"sequencia":22,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"7559ae1b-1e12-4263-b422-71ce14c0a90e"},
+{"sequencia":23,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"453f3fb5-a3f2-4288-9229-df5191247f3d"},
+{"sequencia":24,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"b62b944f-5e45-4468-95c7-36cbc8dbae9a"},
+{"sequencia":25,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"cfd8053c-bc80-4251-ae3e-f29482529537"},
+{"sequencia":26,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"134f7e58-c5c8-490c-9b80-7338590b18b6"},
+{"sequencia":27,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"7a946f08-95e5-4da0-b43e-e551e8c14bd6"},
+{"sequencia":28,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"23394c3c-33ba-4db3-9850-979a5b9e8429"},
+{"sequencia":29,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"4a93f921-f162-474c-b1e8-204a7016cfb0"},
+{"sequencia":30,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"8e91ab6e-6889-46e0-ae48-0832c2dbb364"},
+{"sequencia":31,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"9abf658b-666e-418e-92a8-42a251cc8465"},
+{"sequencia":32,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"6d86fd2e-d7fa-40cd-a68c-dbf34b60700c"},
+{"sequencia":33,"data":"2026-12-08","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"8717557b-fdc9-4073-8dfa-895791a563a2"},
+{"sequencia":34,"data":"2026-12-16","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"a783408b-5bba-4462-a154-ff99e724b4ab"},
+{"sequencia":35,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"b039761f-ab7f-45d2-8e2d-b0408cb6fe40"},
+{"sequencia":36,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"659c9f2f-84cc-426d-a484-500d7a55fe42"},
+{"sequencia":37,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"69040cde-e4a5-492f-be15-333ca329b945"},
+{"sequencia":38,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"c7b3a229-7362-4704-be88-f482beef8b14"},
+{"sequencia":39,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"60c97bc4-a879-474d-ac18-4dce0eae0f20"},
+{"sequencia":40,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"b069e484-399a-4f52-a351-95dba5deb89d"},
+{"sequencia":41,"data":null,"tipo":"Atas do RDC (propostas/lances/habilitação)","fase":"Habilitação/Propostas","link_publico":"b2591c5c-a646-4d87-810b-4a9c191a3743"},
+{"sequencia":42,"data":null,"tipo":"Adjudicação","fase":"Adjudicação/Homologação","link_publico":"d06ebc07-0d27-476d-923c-cb94facea05c"},
+{"sequencia":43,"data":null,"tipo":"Homologação","fase":"Adjudicação/Homologação","link_publico":"d763b81f-1a84-41f1-93f4-5d22b2fe7bf0"}
 ]
 }

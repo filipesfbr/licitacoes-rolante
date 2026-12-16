@@ -1,5 +1,7 @@
 {"codigo":55856,
-"vencedores":[]
+"vencedores":[
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"STEEL SOLUTION MOBILIARIO CORPORATIVO EIRELI","documento":"20.489.785/0001-15","descricao":"ARQUIVO DESLIZANTE PARA RESERVA TÉNICA DO MUSEU HISTÓRICO DE ROLANTEDULO 425X2.230X2.000 DESLIZANTE; 01 MÓDULO 850X2.230X2.000 DESLIZANTE; 01 MÓDULO 425X2.230X2.000 FIXO; 01 FECHADURA GERAL DO CONJUNTO; 02 EXTENSÕES DE 2.105MM DE TRILHO DIRETO N","descricao_adicional":"<p>Arquivo deslizante para acondicionamento de materiais da reserva t&eacute;cnica do Museu Hist&oacute;rico de Rolante, composto por: 01 M&oacute;dulo 425x2.230x2.000 deslizante; 01 M&oacute;dulo 850x2.230x2.000 deslizante; 01 M&oacute;dulo 425x2.230x2.000 fixo; 01 Fechadura geral do conjunto; 02 Extens&otilde;es de 2.105mm de trilho direto no piso; 37 Prateleira p/ face 425mm; 05 Gavetas p/ pasta suspensa p/ face 425mm; 08 Piso p/ face 425mm; 02 Man&iacute;pulo de 3 hastes c/ trava individual embutida; 04 Portas etiqueta.</p>\n","unidade":"UN","valor_referencia":75403.9,"valor_vencedor":72750,"quantidade":1}
+]
 ,"itens":[
 {"lote":0,"item":1,"descricao":"ARQUIVO DESLIZANTE PARA RESERVA TÉNICA DO MUSEU HISTÓRICO DE ROLANTEDULO 425X2.230X2.000 DESLIZANTE; 01 MÓDULO 850X2.230X2.000 DESLIZANTE; 01 MÓDULO 425X2.230X2.000 FIXO; 01 FECHADURA GERAL DO CONJUNTO; 02 EXTENSÕES DE 2.105MM DE TRILHO DIRETO N","descricao_adicional":"<p>Arquivo deslizante para acondicionamento de materiais da reserva t&eacute;cnica do Museu Hist&oacute;rico de Rolante, composto por: 01 M&oacute;dulo 425x2.230x2.000 deslizante; 01 M&oacute;dulo 850x2.230x2.000 deslizante; 01 M&oacute;dulo 425x2.230x2.000 fixo; 01 Fechadura geral do conjunto; 02 Extens&otilde;es de 2.105mm de trilho direto no piso; 37 Prateleira p/ face 425mm; 05 Gavetas p/ pasta suspensa p/ face 425mm; 08 Piso p/ face 425mm; 02 Man&iacute;pulo de 3 hastes c/ trava individual embutida; 04 Portas etiqueta.</p>\n","unidade":"UN","quantidade_min":0,"quantidade_max":1,"valor_referencia":75403.9}
 ]
@@ -12,6 +14,17 @@
 {"sequencia":6,"data":"2026-11-27","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"0d7cf598-afbc-4774-bc67-6f265064362d"},
 {"sequencia":7,"data":"2026-11-27","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"ac1542b6-6558-4e6e-92ca-fa8e45e21921"},
 {"sequencia":8,"data":"2026-11-27","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"25e20d69-f54c-453d-9b73-c385f2b151e6"},
-{"sequencia":9,"data":"2026-11-27","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"96c66365-fdb7-45b0-a6f7-d3577e455300"}
+{"sequencia":9,"data":"2026-11-27","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"96c66365-fdb7-45b0-a6f7-d3577e455300"},
+{"sequencia":10,"data":"2026-12-11","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/u2umtq21h0ikpxibqr72_Docs%20Steel.rar?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261216%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261216T201117Z&X-Amz-SignedHeaders=host&X-Amz-Signature=a1a5e1bb3ee2955abc1cd017fc52000d175023ff05098f18aef67e0b485447eb"},
+{"sequencia":11,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"c55b97a5-9fbe-4230-a990-04df8c1f229a"},
+{"sequencia":12,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"0e1e8050-ee10-4d1e-82a4-97615bc3f054"},
+{"sequencia":13,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"89675c10-0ae8-4711-b240-ebbfe1a04c31"},
+{"sequencia":14,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"a325efff-f1fd-4b3c-9f0f-0bdb9c098504"},
+{"sequencia":15,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"b287fbb3-028c-4582-bed9-76f04c301f20"},
+{"sequencia":16,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"6461f2e7-483f-459f-ab3e-5971e68e421b"},
+{"sequencia":17,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"daf15b8a-b052-4384-8e37-2496eff73959"},
+{"sequencia":18,"data":null,"tipo":"Atas do RDC (propostas/lances/habilitação)","fase":"Habilitação/Propostas","link_publico":"a1592c07-8548-483b-9b5d-6c3ac08964c0"},
+{"sequencia":19,"data":null,"tipo":"Adjudicação","fase":"Adjudicação/Homologação","link_publico":"4f8f0d72-e18d-4ded-a01c-1b40bbf73932"},
+{"sequencia":20,"data":null,"tipo":"Homologação","fase":"Adjudicação/Homologação","link_publico":"006254cd-8093-41c4-a76c-b55b4346b9a1"}
 ]
 }
