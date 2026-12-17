@@ -34,5 +34,12 @@
 {"detectado_em":"2026-12-16","codigo":55754,"ano":2026,"campo":"status","antes":"Em Andamento","depois":"Encerramento"},
 {"detectado_em":"2026-12-16","codigo":55754,"ano":2026,"campo":"total","antes":0,"depois":36104.3},
 {"detectado_em":"2026-12-16","codigo":55303,"ano":2026,"campo":"total","antes":0,"depois":779979},
-{"detectado_em":"2026-12-16","codigo":55213,"ano":2026,"campo":"total","antes":0,"depois":331997}
+{"detectado_em":"2026-12-16","codigo":55213,"ano":2026,"campo":"total","antes":0,"depois":331997},
+{"detectado_em":"2026-12-17","codigo":56090,"ano":2026,"campo":"status","antes":"Em Andamento","depois":"Encerramento"},
+{"detectado_em":"2026-12-17","codigo":55303,"ano":2026,"campo":"status","antes":"Em Andamento","depois":"Encerramento"},
+{"detectado_em":"2026-12-17","codigo":55303,"ano":2026,"campo":"total","antes":779979,"depois":389989},
+{"detectado_em":"2026-12-17","codigo":55205,"ano":2026,"campo":"status","antes":"Em Andamento","depois":"Encerramento"},
+{"detectado_em":"2026-12-17","codigo":55205,"ano":2026,"campo":"total","antes":0,"depois":128000},
+{"detectado_em":"2026-12-17","codigo":55213,"ano":2026,"campo":"status","antes":"Em Andamento","depois":"Encerramento"},
+{"detectado_em":"2026-12-17","codigo":55213,"ano":2026,"campo":"total","antes":331997,"depois":165998}
 ]

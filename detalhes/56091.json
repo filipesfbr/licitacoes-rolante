@@ -1,0 +1,20 @@
+{"codigo":56091,
+"vencedores":[
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"ASSOC ROLANTENSE PRO PESSOAS PORTADORAS DE NECESSIDADES ESP","documento":"02.097.117/0001-60","descricao":"CONCESSÃO DE AUXILIO FINANCEIRO","descricao_adicional":null,"unidade":"UN","valor_referencia":20000,"valor_vencedor":20000,"quantidade":1}
+]
+,"itens":[
+{"lote":0,"item":1,"descricao":"CONCESSÃO DE AUXILIO FINANCEIRO","descricao_adicional":null,"unidade":"UN","quantidade_min":0,"quantidade_max":1,"valor_referencia":20000}
+]
+,"anexos":[
+{"sequencia":1,"data":"2026-12-16","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"eb2a1c85-8521-4b70-94a7-a4771fde1c11"},
+{"sequencia":2,"data":"2026-12-16","tipo":"ETP","fase":"Fase Interna","link_publico":"8ecad3b2-e8ae-4ad6-bdfd-e6e84a935c51"},
+{"sequencia":3,"data":"2026-12-16","tipo":"Proposta do fornecedor contratado (orçamento e preço)","fase":"Fase Interna","link_publico":"5ebe80e3-f456-4c12-ba0f-a5f980492798"},
+{"sequencia":4,"data":"2026-12-16","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"c6a8277f-6532-4d34-8f5d-e31438912264"},
+{"sequencia":5,"data":"2026-12-16","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"b35f080a-1eca-492d-94f1-c69f9b5028e3"},
+{"sequencia":6,"data":"2026-12-16","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"9be498a4-7f4b-47e8-b0e0-2388c6b34289"},
+{"sequencia":7,"data":"2026-12-14","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"64b2b2ff-c4c2-4a0a-a103-640a860066ad"},
+{"sequencia":8,"data":"2026-12-16","tipo":"Termo de formalização da inexigibilidade de licitação","fase":"Fase Interna","link_publico":"b1865685-3bcb-4877-a695-a29b004e7db7"},
+{"sequencia":9,"data":"2026-12-16","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"1f3ab97c-ca96-4cb8-b1de-432dc36542e6"},
+{"sequencia":10,"data":"2026-12-17","tipo":"Comprovante de publicação do extrato da inexigibilidade","fase":"Publicação","link_publico":"02567cb2-0925-4e33-b79a-d969b3250ebd"}
+]
+}

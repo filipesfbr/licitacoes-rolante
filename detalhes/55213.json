@@ -1,6 +1,5 @@
 {"codigo":55213,
 "vencedores":[
-{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"NELSON OSVALDO DE SOUZA EIRELI - ME","documento":"17.273.348/0001-55","descricao":"CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DA OBRA DE PAVIMENTAÇÃO DA ESTRADA MUNICIPAL CANTO DOS CARDOSO","descricao_adicional":"","unidade":"UN","valor_referencia":166162.29,"valor_vencedor":165999,"quantidade":1},
 {"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"TERRAPLANAGEM KRUGER LTDA","documento":"60.731.011/0001-73","descricao":"CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DA OBRA DE PAVIMENTAÇÃO DA ESTRADA MUNICIPAL CANTO DOS CARDOSO","descricao_adicional":"","unidade":"UN","valor_referencia":166162.29,"valor_vencedor":165998,"quantidade":1}
 ]
 ,"itens":[
@@ -22,10 +21,10 @@
 {"sequencia":13,"data":"2026-10-05","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"15bdf2c6-40f4-43d7-93f0-28c8da4eca17"},
 {"sequencia":14,"data":"2026-10-05","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"69f43822-8022-43d4-b5a2-3262e448335f"},
 {"sequencia":15,"data":"2026-10-05","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"a6be46a0-bd9a-49f5-a64c-198977713ff4"},
-{"sequencia":16,"data":"2026-10-23","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/lyf34s7vdy19bx5xx2rg_HABILITA%C3%87%C3%83O.rar?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261216%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261216T201351Z&X-Amz-SignedHeaders=host&X-Amz-Signature=7ce3e6d94cb0b9da4b7aead7e039b5d9a012e7f18b0df347154a15fde64769e9"},
+{"sequencia":16,"data":"2026-10-23","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/lyf34s7vdy19bx5xx2rg_HABILITA%C3%87%C3%83O.rar?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261217%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261217T165719Z&X-Amz-SignedHeaders=host&X-Amz-Signature=54902ae711343ee7ac65fc1ab7041726ad29afa333eb30b7903db759d22600d9"},
 {"sequencia":17,"data":"2026-11-27","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"fe88a1b2-d61a-49c7-8527-b8cbdb4e7208"},
-{"sequencia":18,"data":"2026-12-10","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/gqhmxnfzq88ci65qejge_Proposta%20Rolante%20CE18%20-kruger.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261216%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261216T201351Z&X-Amz-SignedHeaders=host&X-Amz-Signature=f158268e7ebc734a057784fb5cbb73b364e5fe373f93dd69cf05344dd6d3dc6c"},
-{"sequencia":19,"data":"2026-12-10","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/yocrvols2pekin1m6bvx_Habilita%C3%A7%C3%A3o%20CE%2018%20-%20Kruger%20Rolante.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261216%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261216T201351Z&X-Amz-SignedHeaders=host&X-Amz-Signature=3b752b4b486264bab34901af39c93aa8a1d4a2d4cc1975103a6dfd1840038e5c"},
+{"sequencia":18,"data":"2026-12-10","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/gqhmxnfzq88ci65qejge_Proposta%20Rolante%20CE18%20-kruger.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261217%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261217T165719Z&X-Amz-SignedHeaders=host&X-Amz-Signature=8ffe461acf20ed8be06d049f0a357b24479ae8140ad3692b2ef70da6c5b0e987"},
+{"sequencia":19,"data":"2026-12-10","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/yocrvols2pekin1m6bvx_Habilita%C3%A7%C3%A3o%20CE%2018%20-%20Kruger%20Rolante.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261217%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261217T165719Z&X-Amz-SignedHeaders=host&X-Amz-Signature=ed1f78ff7387d045b00a6172f9c590b18f165a91f6143bf40d7d73a856451a9b"},
 {"sequencia":20,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"84006ee3-29c3-42fc-b96e-61fcec4bed0f"},
 {"sequencia":21,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"ba0e635f-8f31-4b61-afea-d9228f040bbc"},
 {"sequencia":22,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"1e2e98d6-84bc-4d91-a126-2bd8469d9ba7"},
@@ -36,14 +35,14 @@
 {"sequencia":27,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"08472f0b-b815-412d-a5ed-e6d998befd9b"},
 {"sequencia":28,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"e0450728-0dc3-483f-a40f-0ef2721258f0"},
 {"sequencia":29,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"834de61c-119d-475a-8047-b8d03b46a1f6"},
-{"sequencia":30,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/11s73y0eqmkfof7gwdqe_Projetos%20CE%2018-2026%20-%20Pavimenta%C3%A7%C3%A3o%20Canto%20dos%20Cardoso.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261216%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261216T201351Z&X-Amz-SignedHeaders=host&X-Amz-Signature=af9edc3afde2f1cde41019f274952b315be6332153f52182b6d4a248fec19487"},
+{"sequencia":30,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/11s73y0eqmkfof7gwdqe_Projetos%20CE%2018-2026%20-%20Pavimenta%C3%A7%C3%A3o%20Canto%20dos%20Cardoso.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261217%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261217T165719Z&X-Amz-SignedHeaders=host&X-Amz-Signature=1f5b4c9960d7a91a2f8d458242170bf8d44906fd3a91b74feb9d990e9d8516bc"},
 {"sequencia":31,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"67f4ba6f-a4a6-4663-ba94-1341e79e5cc2"},
 {"sequencia":32,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"119506d8-5715-4fa0-be84-5cbde7efbdaf"},
 {"sequencia":33,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"c043f5bb-5dad-449d-9830-1af39aa1f93d"},
 {"sequencia":34,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"c9537069-1a37-45a2-b8be-2b2517c46d84"},
 {"sequencia":35,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"9c687089-030a-41c4-802d-b955efb83e7c"},
-{"sequencia":36,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"b5d7bd1c-9fbe-4f74-ab23-55d3a7fc0b93"},
-{"sequencia":37,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"d2ebd77f-adc9-485a-88eb-3106a209dcd6"},
-{"sequencia":38,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"48788c9e-3aca-4a1d-a980-887aaa3adb5f"}
+{"sequencia":36,"data":null,"tipo":"Atas do RDC (propostas/lances/habilitação)","fase":"Habilitação/Propostas","link_publico":"b5d7bd1c-9fbe-4f74-ab23-55d3a7fc0b93"},
+{"sequencia":37,"data":null,"tipo":"Adjudicação","fase":"Adjudicação/Homologação","link_publico":"d2ebd77f-adc9-485a-88eb-3106a209dcd6"},
+{"sequencia":38,"data":null,"tipo":"Homologação","fase":"Adjudicação/Homologação","link_publico":"48788c9e-3aca-4a1d-a980-887aaa3adb5f"}
 ]
 }
