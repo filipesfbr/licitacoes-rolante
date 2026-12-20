@@ -81,8 +81,12 @@ export function criarApi(fonte: Fonte, op: Opcoes = {}) {
         await esperar(5000 * tentativa);
         continue;
       }
+      // 200 com status "error": sob carga o portal devolve isso mesmo para pedido válido,
+      // então tenta de novo como nos 5xx. Antes, uma resposta assim derrubava a coleta inteira.
       if (json.status !== 'success' && json.status !== true) {
-        throw new Error(`${caminho}: status ${JSON.stringify(json.status)}`);
+        if (tentativa >= TENTATIVAS) throw new Error(`${caminho}: status ${JSON.stringify(json.status)}`);
+        await esperar(5000 * tentativa);
+        continue;
       }
       return json;
     }
