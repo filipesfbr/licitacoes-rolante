@@ -1,5 +1,7 @@
 {"codigo":55142,
-"vencedores":[]
+"vencedores":[
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"FUFAMED COM. IMP. MÉD. HOSP. LTDA.","documento":"93.305.910/0001-63","descricao":"TIRA REAGENTE PARA DETERMINAÇÃO DE GLICEMIA","descricao_adicional":"<p>caixa com 50 unidades.</p>\n","unidade":"CX","valor_referencia":25.02,"valor_vencedor":19.53,"quantidade":2000}
+]
 ,"itens":[
 {"lote":0,"item":1,"descricao":"TIRA REAGENTE PARA DETERMINAÇÃO DE GLICEMIA","descricao_adicional":"<p>caixa com 50 unidades.</p>\n","unidade":"CX","quantidade_min":0,"quantidade_max":2000,"valor_referencia":25.02}
 ]
@@ -11,6 +13,23 @@
 {"sequencia":5,"data":"2026-09-29","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"26e21ab5-282e-4f98-adf0-ec6e59df5e6d"},
 {"sequencia":6,"data":"2026-09-29","tipo":"Outros documentos","fase":"Edital Publicado","link_publico":"d8e8002a-73da-42ba-8e21-3143a2490b07"},
 {"sequencia":7,"data":"2026-09-29","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"5308108f-c4eb-41d1-b39b-187eb8b96a9b"},
-{"sequencia":8,"data":"2026-09-29","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"ced71a99-b9f0-438d-9e67-c80a7e689d49"}
+{"sequencia":8,"data":"2026-09-29","tipo":"Convocação-Aviso de edital","fase":"Edital Publicado","link_publico":"ced71a99-b9f0-438d-9e67-c80a7e689d49"},
+{"sequencia":9,"data":"2026-10-13","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/9plpqs5hve57h32sdw3a_DOCUMENTOS%20-%20ROLANTE%20-%20RS%20PE%2030.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261223%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261223T174233Z&X-Amz-SignedHeaders=host&X-Amz-Signature=60ec3653c3cd89d13fc85def1403c869811e9d2104b9230e5329aa06cd7333a7"},
+{"sequencia":10,"data":"2026-11-04","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"c1a15ddc-1f0a-45ef-a0ac-1a46207a7463"},
+{"sequencia":11,"data":"2026-11-24","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"https://anexoscontabilidade.s3.us-west-2.amazonaws.com/1093/wk9zjfgni0fsjwzpt98w_DOCUMENTOS%20E%20PROPOSTA%20PE%2030.zip?X-Amz-Expires=3600&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIFRWBYIEERIVG3JQ%2F20261223%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261223T174235Z&X-Amz-SignedHeaders=host&X-Amz-Signature=c7109e053a371819c8f8926eb3419c4f8890ba635705058ebeb34106ea1cdac9"},
+{"sequencia":12,"data":"2026-12-16","tipo":"Outros documentos","fase":"Fase Interna","link_publico":"c8416440-af85-46d3-8989-5e746ded560a"},
+{"sequencia":13,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"46e5a475-1de4-40f1-93de-1809f004e7a8"},
+{"sequencia":14,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"1a829889-651c-4094-8a16-8fed5ff3ea5a"},
+{"sequencia":15,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"1a09035b-bee7-487c-b418-2d2c1ee05bd8"},
+{"sequencia":16,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"d9f2bb2d-8877-4a21-92f0-17c2d8fd7278"},
+{"sequencia":17,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"ed5282a3-d092-4ebb-a02c-20370b636508"},
+{"sequencia":18,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"3b03e6d2-2149-4e56-84f2-0317d4e7f54f"},
+{"sequencia":19,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"42c00d9f-a1fd-45aa-a2b1-fe3a089269b9"},
+{"sequencia":20,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"e0ec02a6-99d6-41cd-9e7d-1c5b45e32c68"},
+{"sequencia":21,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"a12d8a63-eaef-4eda-b3f3-c5ef269ddf1f"},
+{"sequencia":22,"data":null,"tipo":"Outros documentos","fase":"Fase Interna","link_publico":"e96571d3-ae01-47b1-a6f9-5f18737caf20"},
+{"sequencia":23,"data":null,"tipo":"Atas do RDC (propostas/lances/habilitação)","fase":"Habilitação/Propostas","link_publico":"1319eddc-34fa-4333-b4b0-75a22a0c0dab"},
+{"sequencia":24,"data":null,"tipo":"Adjudicação","fase":"Adjudicação/Homologação","link_publico":"620ea465-5067-48db-b9f8-5bfc346e9611"},
+{"sequencia":25,"data":null,"tipo":"Homologação","fase":"Adjudicação/Homologação","link_publico":"7bc9b2a2-5820-4a4f-b779-3025b771f707"}
 ]
 }

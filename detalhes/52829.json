@@ -1,6 +1,6 @@
 {"codigo":52829,
 "vencedores":[
-{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"LABORATORIO PRO VIDA","documento":"10.644.874/0001-35","descricao":"PRESTAÇÃO DE SERVIÇOS DE EXAMES LABORATORIAIS","descricao_adicional":"","unidade":"UN","valor_referencia":45000,"valor_vencedor":45000,"quantidade":12},
+{"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"ARAUJO E FLECK LTDA","documento":"10.644.874/0001-35","descricao":"PRESTAÇÃO DE SERVIÇOS DE EXAMES LABORATORIAIS","descricao_adicional":"","unidade":"UN","valor_referencia":45000,"valor_vencedor":45000,"quantidade":12},
 {"lote":0,"item":1,"pessoa_fisica":false,"fornecedor":"BOM PASTOR LABORATORIO CLINICO","documento":"89.667.927/0003-55","descricao":"PRESTAÇÃO DE SERVIÇOS DE EXAMES LABORATORIAIS","descricao_adicional":"","unidade":"UN","valor_referencia":45000,"valor_vencedor":45000,"quantidade":12}
 ]
 ,"itens":[
