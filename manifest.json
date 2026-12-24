@@ -1,6 +1,6 @@
 {
-  "coletado_em": "2026-12-23T14:54:32-03:00",
-  "iniciado_em": "2026-12-23T14:25:39-03:00",
+  "coletado_em": "2026-12-24T14:48:29-03:00",
+  "iniciado_em": "2026-12-24T14:19:56-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "portalLicitacoes": "https://transparencia.abase.com.br/licitacoes/apvqyIT7vjY=",
@@ -403,6 +403,6 @@
     "detalhes/46065.json": "sha256:afe5ca6550757e9e801a0f68c9e007056b6d5d5f9e1087a7bc1444e816a1a884",
     "detalhes/46066.json": "sha256:12bcd7c6019113d4d1fb3ee29e99a008e1c36136700f2e34019a198e255fda94",
     "historico-alteracoes.json": "sha256:ab6f071c40240da54e45aafe76353ef4b571c375fdbb1aa64308f0ac6783f227",
-    "cnpj.json": "sha256:3c1923dea674fa1a28699169bb79080e0688e5aa171c7d5f9eff213a470c205a"
+    "cnpj.json": "sha256:bf99c73ed32862bcdc72e0c6da4a6911b3eda1b1b5b1c08b5114e15c126aa96f"
   }
 }
