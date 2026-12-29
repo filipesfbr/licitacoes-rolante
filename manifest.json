@@ -1,6 +1,6 @@
 {
-  "coletado_em": "2026-12-28T18:22:32-03:00",
-  "iniciado_em": "2026-12-28T17:53:54-03:00",
+  "coletado_em": "2026-12-29T15:36:37-03:00",
+  "iniciado_em": "2026-12-29T15:08:12-03:00",
   "fonte": {
     "portal": "https://transparencia.abase.com.br/home/apvqyIT7vjY=",
     "portalLicitacoes": "https://transparencia.abase.com.br/licitacoes/apvqyIT7vjY=",
@@ -213,7 +213,7 @@
     "detalhes/56099.json": "sha256:7fbc1f0be8ff0b3bb01f160e2fdead156231105fca6c20beacc356259e10ac23",
     "detalhes/56091.json": "sha256:ac8993d2e19f6e1ed6ffd5b2c0fe142e72299106e2a6cb2106cb9ab2d14ce9e9",
     "detalhes/56090.json": "sha256:2e2b34e29bfcffe42d1212199c6d9925576d7072edd8f63913a8daeae0d543a9",
-    "detalhes/56039.json": "sha256:7cda07c8420830d64ff1b33017cb71fc96cedcae8100b88e829ffd44424168d1",
+    "detalhes/56039.json": "sha256:0419e4e4dfbc22001654f8d3379ccc084c42fff86f08bdf857427c22734827a6",
     "detalhes/55983.json": "sha256:0d3d2db94e9ebd4b2082466bb804568aa047c1a2bf32796655fadb96a9090605",
     "detalhes/55976.json": "sha256:21e7f98c78b1a8a4c80f395aa018de276908d777847897e43748b4b0cd407b85",
     "detalhes/55975.json": "sha256:50e0c82c234272d2af1cd823bef0ca49d749a25cdb70f5587b7ff526b17e2858",
@@ -403,6 +403,6 @@
     "detalhes/46065.json": "sha256:afe5ca6550757e9e801a0f68c9e007056b6d5d5f9e1087a7bc1444e816a1a884",
     "detalhes/46066.json": "sha256:12bcd7c6019113d4d1fb3ee29e99a008e1c36136700f2e34019a198e255fda94",
     "historico-alteracoes.json": "sha256:ab6f071c40240da54e45aafe76353ef4b571c375fdbb1aa64308f0ac6783f227",
-    "cnpj.json": "sha256:0445544d1f68765fe5fada0902a93f68f4dfbe5b90f4b843d687bdf846ea403c"
+    "cnpj.json": "sha256:2e31a5515f4dbadcbd9f3c1e618eac756cd3fb14c32fedf8cee3368aa8652be3"
   }
 }
